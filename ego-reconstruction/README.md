@@ -1,3 +1,9 @@
+# EGO Reconstruction Agent R27
+
+[多视角重建与双臂接触验证](r27/README.md) · [三轮验证结果](r27/VALIDATION.md)
+
+入口为 `r27/workflow.py`。独立表面与光照模块、连续视频运动分析、固定双臂开合、反事实复算和匿名盲审已串联。真实接触与完整视觉验收尚未通过。R26 代码保持原样。
+
 # EGO Reconstruction Agent R26
 
 [笔记本重建与双 PiPER 运行手册](r26/README.md) · [本次验证摘要](r26/VALIDATION.md)

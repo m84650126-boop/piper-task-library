@@ -1,0 +1,33 @@
+{
+  "policy_sha256": "e71fbc5c63c24b6d04bfd1a80e2736ff4bff3f87e4d89aee73d9d9c7a50b6500",
+  "source": "stereo",
+  "state_frame": 84,
+  "rounds": [
+    [
+      74,
+      131,
+      271
+    ],
+    [
+      89,
+      167,
+      301
+    ],
+    [
+      103,
+      199,
+      287
+    ]
+  ],
+  "opening_min_deg": 75,
+  "closed_max_deg": 1,
+  "initial_deg": 0,
+  "release_s": 0.4,
+  "release_force_N": 0.001,
+  "min_touch_N": 0.009,
+  "speed_limit": 1.2,
+  "unexpected_N": 0.08,
+  "control_ms": 20,
+  "dt_ms": 0.5,
+  "description": "Fixed bases, unactuated revolute. Must open and close on the same run, no object position targets. Re-test at dt/2. Stop on dual acceptance, exhausted holdout budget or irreducible evidence gap. No measured target data available."
+}
