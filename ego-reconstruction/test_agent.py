@@ -21,14 +21,16 @@ class Checks(unittest.TestCase):
         self.assertTrue(result['agreement'])
         self.assertFalse(result['eligible'])
     def test_seal(self):
-        root=self.file.parent
-        asset=root/'fixture.txt'
+        root=self.root
+        asset=self.file.parent/'fixture.txt'
         cert=root/'test_instrument.json'
         review.save(cert,dict(drive='load_cell',serial='MOCK',operator='unit test',calibrated_at='MOCK',
-             tare_verified=True,time_sync_verified=True,record=asset.name))
+             tare_verified=True,time_sync_verified=True,record='sensor/fixture.txt'))
         self.data.update(kind='controlled',instrument_file=cert.name)
         session=root/'session.json'
-        self.file.rename(root/'original.json')
+        for row in self.data['trials']:
+            row['file']='sensor/'+row['file']
+        self.file=root/'lab.json'
         review.save(session,self.data)
         lab.seal(session,asset)
         lab.validate(self.file)
