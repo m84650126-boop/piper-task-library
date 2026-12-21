@@ -1,4 +1,4 @@
-"""Portable R24 driver. Run python agent.py -h."""
+"""R25 audit and calibration driver. Run python agent.py -h."""
 from pathlib import Path
 import os, sys, argparse, subprocess, shutil
 from review import ROOT,need,validate,packet,sha,read

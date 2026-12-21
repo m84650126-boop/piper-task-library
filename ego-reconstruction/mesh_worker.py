@@ -30,6 +30,13 @@ for label in np.unique(labels):
     col.data.foreach_set('color',np.c_[np.where(c<=.04045,c/12.92,((c+.055)/1.055)**2.4),np.ones(len(c))].astype('f').ravel())
     obj=bpy.data.objects.new(f'label_{label}',mesh)
     scene.collection.objects.link(obj)
+    if label>0:
+        carrier=bpy.data.objects.new(f'instance_{label}',None)
+        scene.collection.objects.link(carrier)
+        obj.parent=carrier
+        obj['r25_contact_status']='unverified measured surface'
+        carrier['r25_role']='movable geometry'
+        carrier['r25_local_bounds']=[float(x)for x in np.ptp(xyz[ids],axis=0)]
 folder=root/'render';folder.mkdir(exist_ok=False)
 asset=folder/'final.blend'
 bpy.ops.wm.save_as_mainfile(filepath=str(asset))

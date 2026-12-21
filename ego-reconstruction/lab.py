@@ -73,6 +73,18 @@ def solve(groups):
     need(np.min(norm)>1e-8 and np.linalg.matrix_rank(x)==x.shape[1] and np.linalg.cond(x/norm)<1e3,'rank or excitation')
     raw=np.linalg.lstsq(x,y,rcond=None)[0];p=nnls(x/norm,y)[0]/norm
     return p,raw,float(np.linalg.cond(x/norm))
+def compatibility(data):
+    """Independent train-only consistency diagnosis. Never drop a target trial silently."""
+    rows=[]
+    for X,y in data:
+        if np.linalg.matrix_rank(X)<X.shape[1]:
+            rows.append(dict(ok=False,reason='individual trial is rank deficient'))
+            continue
+        p=np.linalg.lstsq(X,y,rcond=None)[0]
+        residual=float(np.linalg.norm(y-X@p)/max(np.linalg.norm(y),1e-10))
+        rows.append(dict(raw=p.tolist(),relative_residual=residual,ok=bool(residual<=.4 and p[0]>0 and p[1]>0)))
+    return rows
+
 def fit(file,out):
     r=validate(file);out.mkdir(exist_ok=False,parents=True)
     rows=[t for t in r['trials'] if t['split']=='fit']
@@ -93,7 +105,8 @@ def fit(file,out):
     scales=[scale(1),scale(2)]
     need(min(scales)>1e-6,'no motion')
     positive=bool((raw>0).all() and (p>1e-8).all())
-    result=dict(spec=sha(file),asset=r['asset_sha256'],subject=r['subject'],fit_ids=[t['id']for t in rows],numerical=seen,
+    diag=compatibility(data)
+    result=dict(compatibility=diag,consistent=all(x['ok'] for x in diag),spec=sha(file),asset=r['asset_sha256'],subject=r['subject'],fit_ids=[t['id']for t in rows],numerical=seen,
         model=r['model'],kind=r['kind'],drive=r['drive'],condition=cond,normalization=scales,
         parameters=dict(zip(KEYS[r['model']],p.tolist())),unconstrained=raw.tolist(),positive=positive,
         interval95=dict(zip(KEYS[r['model']],np.percentile(bootstrap,[2.5,97.5],axis=0).T.tolist())),
@@ -136,7 +149,7 @@ def evaluate(file,out,engine='scipy'):
     numeric=all(0<=t['position_nrmse']<=threshold and 0<=t['velocity_nrmse']<=threshold for t in results)
     resolved=all(0<lo<=hi and hi-lo<=2*f['parameters'][key] for key,(lo,hi) in f['interval95'].items())
     verdict=dict(fit=sha(out/'fit.json'),engine=engine,tests=results,threshold=threshold,agreement=numeric,intervals_resolved=resolved,
-        eligible=bool(r['kind']=='controlled'and engine=='newton'and numeric and resolved and f['positive'] and len(results)>=3),scene_pass=False)
+        eligible=bool(r['kind']=='controlled'and engine=='newton'and numeric and resolved and f.get('consistent',False) and f['positive'] and len(results)>=3),scene_pass=False)
     save(out/(engine+'.json'),verdict)
     print(engine,'test',[(t['trial'],round(t['position_nrmse'],4),round(t['velocity_nrmse'],4))for t in results])
     return verdict

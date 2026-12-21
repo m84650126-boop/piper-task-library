@@ -1,4 +1,8 @@
-# EGO Reconstruction Agent R24
+# EGO Reconstruction Agent R25
+
+本分支提供原视频解码、相机与表面恢复、可分离网格、三维资产直渲、匿名评审交换、物理辨识与阻断检查。[R25 使用手册](VIDEO.md) 介绍新的视频入口和能力边界。[实验记录](VALIDATION.md) 提供去标识化结果。R24 基线保留在独立分支。
+
+完成下方安装后运行 `python synthetic_video.py "$RUN/stereo"`，从两路合成视频开始验证整个渲染链。真实输入请遵循各自授权。
 
 本目录在独立分支上运行。它接受两类输入。已有项目可提交打包的 Blender 终版场景和已配准相机。新项目也可提交带位姿、米制深度、实例标签的 RGB-D 关键帧，生成可分离的物体网格。视觉和几何验收共用同一个终版文件、相机清单和 Cycles 输出。物理标定通过同一文件的 SHA-256 绑定到目标版本。
 
@@ -9,7 +13,7 @@
 建议使用 Python 3.12 和 Blender 5.1.1。下面以 Linux shell 为例。将已安装的 Blender 加入 PATH，或设置 BLENDER 为可执行文件的绝对路径。若独立 Python 已安装 bpy，可设置 EGO_BPY_PYTHON 和可选的 EGO_BPY_PATH。不要将两个 Python 环境的 site-packages 混用。默认使用 CPU。
 
 ```bash
-git clone --branch ego-r24 --single-branch https://github.com/m84650126-boop/piper-task-library.git
+git clone --branch ego-r25 --single-branch https://github.com/m84650126-boop/piper-task-library.git
 cd piper-task-library/ego-reconstruction
 python3.12 -m venv .venv
 source .venv/bin/activate
@@ -52,7 +56,7 @@ python agent.py seal /secure/slide/session.json "$RUN/frozen/render/final.blend"
 python agent.py calibrate /secure/slide/lab.json "$RUN/frozen/render/final.blend" /secure/slide/output
 ```
 
-新场景入口使用已标定的 RGB-D 和实例追踪结果。仅融合至少两帧观察到的表面，按标签分离，颜色为测得的外观近似。未知表面、材质分解、连续布料变形和铰链建模仍需上游重建或修订。修订资产后必须生成新清单与新留出集。本目录未打包历史 R23 私有建模工程，无法从任意单目视频自动生成完整真实资产。
+兼容的 build 入口使用已标定的 RGB-D 和实例追踪结果。仅融合至少两帧观察到的表面，按标签分离，颜色为测得的外观近似。未知表面、材质分解、连续布料变形和铰链建模仍需上游重建或修订。修订资产后必须生成新清单与新留出集。本目录未打包历史私有工程。R25 的视频入口能估计新场景表面，无法保证任意单目视频的尺度、遮挡区和可交互资产都能完整恢复。
 
 ## 公共传感器基准
 
