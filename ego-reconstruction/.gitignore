@@ -1,0 +1,15 @@
+*
+!*.py
+!*.md
+!requirements*.txt
+!.gitignore
+!.gitattributes
+!policy.json
+!dfki.json
+.venv/
+__pycache__/
+inputs/
+records/
+results/
+evidence/
+.env*

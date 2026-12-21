@@ -1,0 +1,44 @@
+[
+  {
+    "file": "system_identification.csv",
+    "url": "https://raw.githubusercontent.com/dfki-ric-underactuated-lab/torque_limited_simple_pendulum/dbd72be94453939a75e0833ab0da00816daa1329/results/control_method_pd/system_identification/data_measured.csv",
+    "sha256": "3a5728e9c5530dd9066c0d7fda4c6a9bf50d86f94538629ace6d2508a7053469",
+    "split": "fit"
+  },
+  {
+    "file": "ddp.csv",
+    "url": "https://raw.githubusercontent.com/dfki-ric-underactuated-lab/torque_limited_simple_pendulum/dbd72be94453939a75e0833ab0da00816daa1329/results/control_method_ddp/data_measured.csv",
+    "sha256": "14748fd189abae7b6392a016f2f0494b54bb2a8c014bc435a84b58dbecb2da35",
+    "split": "fit"
+  },
+  {
+    "file": "direct_collocation.csv",
+    "url": "https://raw.githubusercontent.com/dfki-ric-underactuated-lab/torque_limited_simple_pendulum/dbd72be94453939a75e0833ab0da00816daa1329/results/control_method_direct_collocation/data_measured.csv",
+    "sha256": "c3f990980169815b93ab37078780e13803327dcb6fc9e019f2d261b988cdaf8f",
+    "split": "fit"
+  },
+  {
+    "file": "ilqr.csv",
+    "url": "https://raw.githubusercontent.com/dfki-ric-underactuated-lab/torque_limited_simple_pendulum/dbd72be94453939a75e0833ab0da00816daa1329/results/control_method_ilqr/data_measured.csv",
+    "sha256": "f678b8650c167b04476be244f1b2d807d3e0949c5d7b7fa58522164bdcad0afe",
+    "split": "test"
+  },
+  {
+    "file": "energy_shaping.csv",
+    "url": "https://raw.githubusercontent.com/dfki-ric-underactuated-lab/torque_limited_simple_pendulum/dbd72be94453939a75e0833ab0da00816daa1329/results/control_method_energy_shaping/data_measured.csv",
+    "sha256": "e1844e56f87cf763bdecb3f6f7e5b622a9a3b2d71e907b48ed6148b0a059c209",
+    "split": "test"
+  },
+  {
+    "file": "sac.csv",
+    "url": "https://raw.githubusercontent.com/dfki-ric-underactuated-lab/torque_limited_simple_pendulum/dbd72be94453939a75e0833ab0da00816daa1329/results/control_method_sac/data_measured.csv",
+    "sha256": "e2bfed62046a1bfdbfc8ff5322afd54acbf10521a683668c30ee39b241ea20d9",
+    "split": "test"
+  },
+  {
+    "file": "1nm_torque_limited_swingup_failure.csv",
+    "url": "https://raw.githubusercontent.com/dfki-ric-underactuated-lab/torque_limited_simple_pendulum/dbd72be94453939a75e0833ab0da00816daa1329/results/control_method_pd/1nm_torque_limited_swingup_failure/data_measured.csv",
+    "sha256": "e127d443853f937fa41d6000c71a6ec85c51406f193711806c1fc36a06c9c24a",
+    "split": "test"
+  }
+]

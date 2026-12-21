@@ -1,0 +1,3 @@
+* text=auto eol=lf
+rubric.md -text
+dfki.json -text
