@@ -1,3 +1,9 @@
+# EGO Reconstruction Agent R26
+
+[笔记本重建与双 PiPER 运行手册](r26/README.md) · [本次验证摘要](r26/VALIDATION.md)
+
+新入口是 `r26/run.py`。本分支把首帧几何、固定双臂、接触求解、反事实与 Blender 回放绑定到同一版本。只提供研究验证，双门尚未放行。历史 R25 入口和安装说明保留如下。
+
 # EGO Reconstruction Agent R25
 
 本分支提供原视频解码、相机与表面恢复、可分离网格、三维资产直渲、匿名评审交换、物理辨识与阻断检查。[R25 使用手册](VIDEO.md) 介绍新的视频入口和能力边界。[实验记录](VALIDATION.md) 提供去标识化结果。R24 基线保留在独立分支。

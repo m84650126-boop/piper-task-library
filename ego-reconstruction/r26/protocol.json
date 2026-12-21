@@ -1,0 +1,31 @@
+{
+  "version": "R26",
+  "base": "65ba862dba847113d6ed6f46b32d8316c5ef16e3",
+  "policy": "e71fbc5c63c24b6d04bfd1a80e2736ff4bff3f87e4d89aee73d9d9c7a50b6500",
+  "initial_frame": 0,
+  "holdout": [
+    61,
+    134,
+    289
+  ],
+  "extra": "initial pair used in fit, diagnostic only",
+  "seed": 2601,
+  "control_period": 0.02,
+  "timestep": 0.0005,
+  "check_steps": [
+    0.0005,
+    0.00025,
+    0.000125
+  ],
+  "expect": {
+    "close_min_deg": 15,
+    "contact_each_N": 0.009,
+    "release_below_N": 0.001,
+    "release_last_s": 0.4,
+    "forbidden_N": 0.08,
+    "speed_rad_s": 1.2,
+    "replay_abs": 1e-8,
+    "control": "same idle, one-sided, shorter travel, higher hinge drag, full paired approach. Only the two arms have actuators. Compare fixed commands across dt."
+  },
+  "policy_note": "Use unchanged parent gates, evidence required independently. Engineering tests never override BLOCK."
+}
