@@ -1,0 +1,22 @@
+{
+  "scene": "LightwheelAI/EgoStandard/Arrange Beverage Bottles",
+  "sha256": "<sha256 of authorized input/source.mcap>",
+  "rubric": "e44cab4eaf9404a5cbc831380e59cd435a3d73768331d000376c02baf886a87f",
+  "reserved_indices": [
+    2,
+    -4
+  ],
+  "holdout": "Both eyes at both indices. No target pixels/masks used before freeze. Train initial and end state from other frames. This is a within-clip view holdout, including adjacent frames. No other scene priors.",
+  "dev": [
+    6,
+    -8
+  ],
+  "survey": "both eyes uniform timestamps, and extra samples near endpoints. Never decode test views to working folder.",
+  "eval": "Complete 1920x1456 camera views. Present unretouched renders paired by state. Exclude operator from interpretation. Also report raw full-frame MAE including operator. Reference-only list frozen first. Anonymous A/B.",
+  "goals": {
+    "review_min": 85,
+    "mean_rgb_improvement": 0.05,
+    "visibility": "report independent distinct timestamps, not two cameras as two times",
+    "physics": "each identified loose rigid tabletop item supported initially; gravity settle 1 s, no NaNs, maximum drift <0.008 m. Probe with limited force/lift on individual bodies. Flag contact issues. No claim of real grasp."
+  }
+}

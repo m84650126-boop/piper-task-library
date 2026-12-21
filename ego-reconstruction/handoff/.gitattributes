@@ -1,0 +1,3 @@
+* text eol=lf
+rubric.md -text
+R27_evidence.json -text

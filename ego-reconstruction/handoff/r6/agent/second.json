@@ -1,0 +1,12 @@
+{
+  "after": "First result sealed. Supplementary retest after first blind critique. Same clip and same reviewer. Never replace first test.",
+  "indices": [
+    8,
+    1039
+  ],
+  "models": [
+    "detail",
+    "surface"
+  ],
+  "rules": "Use rubric.md unchanged. Reference list before candidates. Anonymous full width images randomized. No tuning on retest. Both eyes are adjacent to training frames. Human-arm pixels excluded in audit, included in raw MAE."
+}

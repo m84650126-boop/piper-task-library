@@ -1,0 +1,215 @@
+{
+  "scope": "Retrospective of archived R27 trials and a gate wiring check. No new hardware, simulation or human review.",
+  "commit": "b549dedcab6d0699c5836af3763e273657151a1b",
+  "rounds": [
+    {
+      "round": 1,
+      "gate_counts": {
+        "visual": {
+          "PASS": 6,
+          "MISSING": 8,
+          "FAIL": 1
+        },
+        "physical": {
+          "PASS": 6,
+          "MISSING": 4,
+          "FAIL": 3
+        }
+      },
+      "static": {
+        "blind": {
+          "total": 89.55801241454893,
+          "passed": true
+        },
+        "points": 62,
+        "planned": 64,
+        "median_px": 7.0,
+        "p90_px": 21.799999999999997,
+        "valid_fraction": 0.96875
+      },
+      "asset_hashes": {
+        "initial.json": "3725c2e09250a02dd260c5e3e18695fcd3129568948dd155c35dd2449993f9f3",
+        "build.json": "4a4284b2ed9eb4c01f57faa987f4af7ff82ef3747ec491dac62260456d27a09c",
+        "params.json": "4a5185c773b6b92beb06faf18346cc0c38a121e95d312e819bedf1f9082df55d",
+        "ensemble.npz": "f44753b8e173cc77bb1208fa442c175ff45bd4c29138f3175ea9b681f3e48200",
+        "recipe.json": "6953c399f9ee382fcc411208f330b1bd90256603d45d4b6d6b45c355e4f5ccf3",
+        "render/final.blend": "62214241be854e584f48b58dc030772e63ca86abf8473e876d8eea2982230a09",
+        "world.xml": "26fee06fd776ed3f5f5b56d24d30bdc2dd3a01015ad4d84381a5b9c48027c679"
+      },
+      "component_hashes": {
+        "layers": "28d3b02034afd9b44258f7ccee11226f73de07af4c767e9fe71d44cbe6e30725",
+        "lights": "5a8d776bc3f7b270a81cb45a590d139c1f42283e6b3caed15fc4631c7f0b7bce",
+        "shape": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "shape_overrides": [],
+      "array_features": 64,
+      "equipment_samples": 0,
+      "motion": {
+        "opened": 96.54955710557947,
+        "closed": 35.17366076302302,
+        "travel_ok": false,
+        "clean": false
+      },
+      "housing_N": 168.73179163209753,
+      "self_contact_peak_N": 345.9716834606595,
+      "accepted": false
+    },
+    {
+      "round": 2,
+      "gate_counts": {
+        "visual": {
+          "PASS": 6,
+          "MISSING": 8,
+          "FAIL": 1
+        },
+        "physical": {
+          "PASS": 7,
+          "MISSING": 4,
+          "FAIL": 2
+        }
+      },
+      "static": {
+        "blind": {
+          "total": 92.84664987789988,
+          "passed": true
+        },
+        "points": 27,
+        "planned": 28,
+        "median_px": 8.0,
+        "p90_px": 32.35419952970535,
+        "valid_fraction": 0.9642857142857143
+      },
+      "asset_hashes": {
+        "initial.json": "3725c2e09250a02dd260c5e3e18695fcd3129568948dd155c35dd2449993f9f3",
+        "build.json": "4a4284b2ed9eb4c01f57faa987f4af7ff82ef3747ec491dac62260456d27a09c",
+        "params.json": "4a5185c773b6b92beb06faf18346cc0c38a121e95d312e819bedf1f9082df55d",
+        "ensemble.npz": "f44753b8e173cc77bb1208fa442c175ff45bd4c29138f3175ea9b681f3e48200",
+        "recipe.json": "f3b624f10e759e70b1cb77bf09c21cbd0c0d8314b82e63cbb016d20993575aa2",
+        "render/final.blend": "b6dc8c5bf1288e29f08cd7cdbcc5dd7e6a2ebbeba3b62719d8eb7964a0db7567",
+        "world.xml": "c466ea2cc34a6aa32f8f1498e10d112a91738cdf551e42ea7fa8e4fb1297cb7b"
+      },
+      "component_hashes": {
+        "layers": "28d3b02034afd9b44258f7ccee11226f73de07af4c767e9fe71d44cbe6e30725",
+        "lights": "5a8d776bc3f7b270a81cb45a590d139c1f42283e6b3caed15fc4631c7f0b7bce",
+        "shape": "f5e7280118e95d7e5f4fd7b0c8ae9b1ff2b064302fc20dec9ad9729485d19680"
+      },
+      "shape_overrides": [
+        "weighted rail",
+        "roller shade",
+        "blind cord"
+      ],
+      "array_features": 64,
+      "equipment_samples": 0,
+      "motion": {
+        "opened": 97.61924545036972,
+        "closed": -0.00795400189945247,
+        "travel_ok": true,
+        "clean": false
+      },
+      "housing_N": 26.017035282638872,
+      "self_contact_peak_N": 325.6626447718315,
+      "accepted": false
+    },
+    {
+      "round": 3,
+      "gate_counts": {
+        "visual": {
+          "PASS": 6,
+          "MISSING": 8,
+          "FAIL": 1
+        },
+        "physical": {
+          "PASS": 7,
+          "MISSING": 4,
+          "FAIL": 2
+        }
+      },
+      "static": {
+        "blind": {
+          "total": 92.99737023456595,
+          "passed": true
+        },
+        "points": 49,
+        "planned": 49,
+        "median_px": 8.0,
+        "p90_px": 24.216659439142905,
+        "valid_fraction": 1.0
+      },
+      "asset_hashes": {
+        "initial.json": "3725c2e09250a02dd260c5e3e18695fcd3129568948dd155c35dd2449993f9f3",
+        "build.json": "4a4284b2ed9eb4c01f57faa987f4af7ff82ef3747ec491dac62260456d27a09c",
+        "params.json": "4a5185c773b6b92beb06faf18346cc0c38a121e95d312e819bedf1f9082df55d",
+        "ensemble.npz": "f44753b8e173cc77bb1208fa442c175ff45bd4c29138f3175ea9b681f3e48200",
+        "recipe.json": "4ed31941ceb292828262da927ca87c6dda9e18cb2960fcbceca098859402dd06",
+        "render/final.blend": "e975468a74da093caded725d8d8cd77fcac77e3cc83f9f6ac0ad34323287a600",
+        "world.xml": "8e52fd01df0b78910105ab477254d46b3c447b9577befd122e65cfd4f2968af7"
+      },
+      "component_hashes": {
+        "layers": "28d3b02034afd9b44258f7ccee11226f73de07af4c767e9fe71d44cbe6e30725",
+        "lights": "5a8d776bc3f7b270a81cb45a590d139c1f42283e6b3caed15fc4631c7f0b7bce",
+        "shape": "57d2710c1fd441723c99184bb4a7ac0d328690b6629fbd672a2118887085e5b7"
+      },
+      "shape_overrides": [
+        "weighted rail",
+        "roller shade",
+        "blind cord"
+      ],
+      "array_features": 64,
+      "equipment_samples": 0,
+      "motion": {
+        "opened": 97.28200990678687,
+        "closed": -0.007829850422817936,
+        "travel_ok": true,
+        "clean": false
+      },
+      "housing_N": 26.263439552884844,
+      "self_contact_peak_N": 174.42887458488622,
+      "accepted": false
+    }
+  ],
+  "motion_inference": {
+    "scene_matches_round": [
+      2
+    ],
+    "parameter_update": false,
+    "identifiable_rank_given_unknown_input": 0
+  },
+  "synthetic_interface_only": {
+    "warning": "Invented ideal values confined to a separate in-memory interface test. Not measurements. No case was released.",
+    "R27_supplied_field_set_ideal_values": {
+      "visual": {
+        "status": "BLOCK",
+        "not_passing": [
+          "关键物体、材质及遮挡均经复核",
+          "环境与可交互资产覆盖率",
+          "F103 · 关键资产最低完整掩码 IoU",
+          "F103 · 背景 RGB MAE",
+          "F199 · 关键资产最低完整掩码 IoU",
+          "F199 · 背景 RGB MAE",
+          "F287 · 关键资产最低完整掩码 IoU",
+          "F287 · 背景 RGB MAE"
+        ]
+      },
+      "physical": {
+        "status": "BLOCK",
+        "not_passing": [
+          "碰撞、支撑和接触材料已核验",
+          "物理参数可追溯且敏感参数有依据",
+          "真实响应独立于控制输入和拟合数据",
+          "独立实测响应样本数",
+          "实测对照 NRMSE"
+        ]
+      }
+    },
+    "complete_field_set_ideal_values": {
+      "visual": {
+        "status": "PASS",
+        "not_passing": []
+      },
+      "physical": {
+        "status": "PASS",
+        "not_passing": []
+      }
+    }
+  }
+}

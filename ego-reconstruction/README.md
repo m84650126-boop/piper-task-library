@@ -1,3 +1,9 @@
+# EGO Reconstruction 开发交接版
+
+**[从这里接手 R6、R11、R26 与 R27](handoff/README.md)** · [首轮任务提示词](handoff/TAKEOVER.md) · [研发复盘](handoff/retrospective/EGO_Reconstruction_R27_Review.md) · [验证记录](handoff/TESTED.md)
+
+这条独立分支汇集可复用实现、历史案例、复现入口和已知失败。仅限研究仿真，真实双门尚未放行。以下保留各版原说明。
+
 # EGO Reconstruction Agent R27
 
 [多视角重建与双臂接触验证](r27/README.md) · [三轮验证结果](r27/VALIDATION.md)

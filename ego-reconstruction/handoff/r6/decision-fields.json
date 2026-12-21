@@ -1,0 +1,175 @@
+{
+  "observe.json": {
+    "model": "str",
+    "mode": "str",
+    "observed": {
+      "length_in_archive": 9,
+      "first_item_type": "int"
+    },
+    "note": "str",
+    "landmarks": {
+      "0": {
+        "length_in_archive": 22,
+        "first_item_type": {
+          "length_in_archive": 2,
+          "first_item_type": "int"
+        }
+      },
+      "110": {
+        "length_in_archive": 9,
+        "first_item_type": {
+          "length_in_archive": 2,
+          "first_item_type": "int"
+        }
+      },
+      "1043": {
+        "length_in_archive": 16,
+        "first_item_type": {
+          "length_in_archive": 2,
+          "first_item_type": "int"
+        }
+      }
+    },
+    "earlyCaps": {
+      "length_in_archive": 3,
+      "first_item_type": {
+        "length_in_archive": 2,
+        "first_item_type": "int"
+      }
+    },
+    "laterCaps": {
+      "length_in_archive": 11,
+      "first_item_type": {
+        "length_in_archive": 2,
+        "first_item_type": "int"
+      }
+    },
+    "lyingBaseCap": {
+      "length_in_archive": 6,
+      "first_item_type": {
+        "length_in_archive": 2,
+        "first_item_type": {
+          "length_in_archive": 2,
+          "first_item_type": "int"
+        }
+      }
+    },
+    "room": "str"
+  },
+  "review.json": {
+    "source": "str",
+    "evidence": {
+      "length_in_archive": 6,
+      "first_item_type": "str"
+    },
+    "observation": "str",
+    "responses": {
+      "length_in_archive": 4,
+      "first_item_type": "str"
+    },
+    "poses": {
+      "start": {
+        "B09": {
+          "length_in_archive": 4,
+          "first_item_type": "float"
+        }
+      }
+    },
+    "colors": {
+      "grout": "str",
+      "rim": "str",
+      "switch": "str",
+      "iron": "str",
+      "cap": "str",
+      "neck": "str",
+      "base": "str",
+      "red": "str",
+      "edge": "str"
+    },
+    "roughness": {
+      "tile": "float",
+      "board": "float",
+      "stone": "float",
+      "cap": "float",
+      "red": "float"
+    },
+    "corner_x": "float",
+    "rear_y": "float",
+    "board_x": "float",
+    "board_tilt": "float",
+    "exposure": "int",
+    "emission": {
+      "tile": "float",
+      "wall": "float",
+      "board": "float",
+      "stone": "float",
+      "red": "float",
+      "cap": "float",
+      "iron": "float",
+      "switch": "float",
+      "grout": "float",
+      "rim": "float",
+      "neck": "float",
+      "wine": "float",
+      "default": "float"
+    }
+  },
+  "review2.json": {
+    "evidence2": {
+      "length_in_archive": 5,
+      "first_item_type": "str"
+    },
+    "observation2": "str",
+    "changes": {
+      "length_in_archive": 3,
+      "first_item_type": "str"
+    },
+    "colors": {
+      "cap": "str",
+      "neck": "str",
+      "rim": "str",
+      "switch": "str",
+      "iron": "str",
+      "wine": "str",
+      "grout": "str"
+    },
+    "emission": {
+      "tile": "float",
+      "wall": "float",
+      "cap": "float",
+      "red": "float",
+      "neck": "float",
+      "stone": "float",
+      "board": "float",
+      "switch": "float",
+      "rim": "float",
+      "wine": "float"
+    },
+    "roughness": {
+      "neck": "float",
+      "red": "float",
+      "stone": "float",
+      "board": "float"
+    },
+    "board_x": "float",
+    "board_tilt": "float"
+  },
+  "review3.json": {
+    "inspection": "str",
+    "emission": {
+      "stone": "float",
+      "board": "float",
+      "tile": "float",
+      "cap": "float",
+      "red": "float",
+      "neck": "float",
+      "iron": "float"
+    }
+  },
+  "select.json": {
+    "picked": "str",
+    "control": "str",
+    "why": "str",
+    "limitations": "str"
+  }
+}
