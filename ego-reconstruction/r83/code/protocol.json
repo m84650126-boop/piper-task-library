@@ -1,0 +1,9 @@
+{
+"version":"R8.3","rounds":3,"guard":2,
+"anchor":"immutable R8.2 r2 blend and calibrated SI scene, previous training timestamps only",
+"test":"one unused time from each temporal third, both eyes for first, left for other two. Historical fit, evaluation and guard excluded. Freeze before fitting. No held pixels in optimizer or selection.",
+"policy":"per-category maximum across anonymized reviews. No test locations, frame levels, names or per-scene settings. Current batch completes before reviewing. Exhaustion or full dual gate stops.",
+"objective":"pooled fixed development views, loss .35 MAE + .20 worst + .15 border + .10 high-frequency MAE + .10 multiscale structural dissimilarity x100 + .10 edge errors x100. Per-scene regression <=3%, all nominal physics must pass. Keep rejected rounds.",
+"review":"original R6 rubric & R18.1 separate gates, withheld references registered first, one new reviewer per round. Compare with anchor on identical cameras outside review.",
+"rate":2.78
+}
