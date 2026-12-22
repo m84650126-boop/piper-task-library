@@ -1,0 +1,12 @@
+{
+  "version": "R8.2",
+  "rounds": 3,
+  "holdout": "3 distinct timestamps in each round, first both eyes + middle and last left. Exclude all historical training and reserved views and neighbors. Guard of 2 frames either side. Holdout images decoded only after sealing.",
+  "scope": "Frozen R8.1 intermediate assets and original calibrated streams, registration in SI. General refinement of existing reconstruction. No per-clip code, tuning, prompts, crop or time overrides.",
+  "selection": "Shared policy across cases, same development cameras in all rounds. Nominal solver failure forbids promotion. Track full MAE, border MAE, mask MAE, worst view and static point errors. Select lowest pooled development objective with no per-case objective degradation above 3%. Never use held metrics for selection within a round.",
+  "objective": "0.4 * full + 0.25 * outer 18% border + 0.20 * worst + 0.15 * instance (or full if no masks)",
+  "loop": "Apply shared operators using aggregated prior review flags, keep rejected attempts, independent context only, never edit an exposed revision. Stop after full dual pass or three fresh groups. A failed candidate gets its own review and may not replace the champion.",
+  "gates": "Unchanged R6 rubric and R18.1. Incomplete visual ground truth, physical evidence or robot binding blocks production.",
+  "solver": "240 and 480 Hz rest, 480 Hz per-body force release, R8 rigid thresholds. New geometry must be entered in the physical manifest or flagged as visual only. No parameter retuning.",
+  "price_cny_h": 2.78
+}

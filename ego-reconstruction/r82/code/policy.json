@@ -1,0 +1,24 @@
+{
+  "version": "R18.1",
+  "visual": {
+    "min_holdout": 3,
+    "min_full_mask_iou": 0.8,
+    "min_coverage": 0.9,
+    "max_background_mae_255": 20,
+    "max_median_px": 8,
+    "max_p90_px": 16,
+    "min_valid_fraction": 0.75,
+    "min_points": 6
+  },
+  "physical": {
+    "max_initial_overlap_mm": 0.01,
+    "max_contact_penetration_mm": 1,
+    "max_end_position_delta_mm": 10,
+    "max_end_angle_delta_deg": 1,
+    "max_free_drift_deg": 1,
+    "max_strain": 0.05,
+    "max_crossing_frames": 0,
+    "max_response_nrmse": 0.15,
+    "min_response_samples": 3
+  }
+}
