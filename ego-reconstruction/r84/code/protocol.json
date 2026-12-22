@@ -1,0 +1,6 @@
+{"version":"R8.4","rounds":3,"guard":2,"rent":2.78,
+"holdout":"Disjoint thirds. No overlap with previous training or tests. Two frame gap from all training and this experiment's other groups. Where the earlier test buffer cannot be maintained, flag diagnostic only and block acceptance.",
+"comparison":"Fixed reference R8.3 r1. Recompute reference rays on the same held cameras, no target pixels until sealed. No sequence-specific fitting parameters.",
+"transfer":"Lock the general algorithm before image retrieval. Additional sources supply poses, intrinsics, and video only. First pass is zero-shot development transfer, subsequent proposals use feedback. No per-scene improvement logic.",
+"selection":"Equal-weight development cases, sum of fixed RGB, HF, structural and edge losses. Reject >3% per-case regression, non-finite simulation or protected pixel overwrites. Blind review is not used to select the same round.",
+"release":"Original six-dimensional blind rubric, R18.1 gates and strict historical separation are all required. Lack of independent masks, measured contacts or object modeling blocks release."}

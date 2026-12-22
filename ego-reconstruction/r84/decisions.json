@@ -1,0 +1,120 @@
+{
+  "start": [
+    {
+      "blur": 2,
+      "ghost": 2,
+      "reflectance": 1,
+      "occlusion": 1,
+      "structure": 2,
+      "materials": 2
+    },
+    {
+      "blur": 2,
+      "ghost": 1,
+      "reflectance": 2,
+      "occlusion": 3,
+      "structure": 3,
+      "materials": 3
+    }
+  ],
+  "feedback1": [
+    {
+      "blur": 2,
+      "ghost": 3,
+      "reflectance": 2,
+      "occlusion": 2,
+      "structure": 2,
+      "materials": 2
+    },
+    {
+      "blur": 3,
+      "ghost": 3,
+      "reflectance": 3,
+      "occlusion": 2,
+      "structure": 1,
+      "materials": 3
+    },
+    {
+      "blur": 3,
+      "ghost": 3,
+      "reflectance": 2,
+      "occlusion": 3,
+      "structure": 3,
+      "materials": 3
+    },
+    {
+      "blur": 3,
+      "ghost": 2,
+      "reflectance": 2,
+      "occlusion": 2,
+      "structure": 2,
+      "materials": 3
+    },
+    {
+      "blur": 3,
+      "ghost": 2,
+      "reflectance": 2,
+      "occlusion": 3,
+      "structure": 3,
+      "materials": 3
+    },
+    {
+      "blur": 3,
+      "ghost": 3,
+      "reflectance": 3,
+      "occlusion": 3,
+      "structure": 3,
+      "materials": 3
+    }
+  ],
+  "feedback2": [
+    {
+      "blur": 2,
+      "ghost": 3,
+      "reflectance": 1,
+      "occlusion": 2,
+      "structure": 2,
+      "materials": 2
+    },
+    {
+      "blur": 3,
+      "ghost": 3,
+      "reflectance": 3,
+      "occlusion": 2,
+      "structure": 1,
+      "materials": 2
+    },
+    {
+      "blur": 3,
+      "ghost": 3,
+      "reflectance": 2,
+      "occlusion": 3,
+      "structure": 3,
+      "materials": 3
+    },
+    {
+      "blur": 2,
+      "ghost": 2,
+      "reflectance": 2,
+      "occlusion": 2,
+      "structure": 2,
+      "materials": 2
+    },
+    {
+      "blur": 3,
+      "ghost": 3,
+      "reflectance": 2,
+      "occlusion": 3,
+      "structure": 3,
+      "materials": 3
+    },
+    {
+      "blur": 3,
+      "ghost": 2,
+      "reflectance": 3,
+      "occlusion": 3,
+      "structure": 3,
+      "materials": 3
+    }
+  ]
+}
