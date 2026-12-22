@@ -1,0 +1,8 @@
+{
+  "survey": "Pick two different clips with visible objects, supporting planes and useful static phases. Selection by visual inspection, not random.",
+  "train": "0, last and 11 uniformly spaced interior frames. Three stereo depth samples per selected clip, more RGB views allowed. No holdouts for fitting or mapping.",
+  "dev": "Compare the left eye of start/end or other documented stationary poses on train. Inspect the rendering with full frame and foreground errors. Refine geometry and materials.",
+  "reserved": "First blind pair at frames 3 and N-4, both eyes. Spare at 6 and N-7, both eyes if final revision required. Cameras retained. Temporal neighbors, not independent scenes. No manual or per-test alignment. Moving hands count in full MAE only. Reference-only scoring inventory before anonymous final views.",
+  "review": "R6 rubric v1, no relaxation. Both states and eyes, all architecture and materials. Report any changes of state before each held-out view. Direct rendering, no hidden screen cards or replacement pixels.",
+  "physics": "Newton CPU imported from USD, SI. Read mass, shapes, body counts. At 240 and 480 Hz, one second: finite state, static arrangement settles with <=8 mm maximum body translation and no overturn for each; report failures. Independently test one object under displacement. Contact, material or friction assumptions do not certify robot use."
+}

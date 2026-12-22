@@ -1,0 +1,28 @@
+{
+  "id": "R8.1",
+  "selection": "Two unused MCAPs by size rank within cached Stack Cups (3rd) and Stack Dishwashing Sponges (1st). Include failures.",
+  "historical": [
+    "bottles sim",
+    "books release",
+    "toys release"
+  ],
+  "history_scope": "Rebuild from raw RGB with versioned priors, replay rig tests and compare directly rendered held cameras. No new blind claims.",
+  "time_groups": {
+    "reserved": [
+      3,
+      -4,
+      6,
+      -7
+    ],
+    "scope": "Both eyes, N-relative negative indices. Four held instants. No training pixels from +/- 1 frame. Endpoint neighbors, same clip. No score-driven retry on used views."
+  },
+  "development": "evenly spaced development frames across clip excluding holdouts and adjacent frames, additional views chosen from permitted intervals only",
+  "iterations": 2,
+  "repair": "Compare at identical development cameras. Reject non-improving appearance edits, stale parent and pose/geometry drift. Lock world before reading final views.",
+  "criteria": {
+    "rigid": "R8 static peak <=8 mm 1s, upright; 240/480 Hz. Direct lift >35 mm, return and neighbors <8 mm. Test neither confirms grasp nor material.",
+    "visual": "R6 rubric, 85/90/75/70, no major defect, independent review mandatory. Full R18.1 policy still applies for production.",
+    "metrics": "Report whole RGB MAE with hands for fixed endpoint views. Do not infer acceptance from MAE alone."
+  },
+  "release": "BLOCK without independent real evidence and both complete gates."
+}
