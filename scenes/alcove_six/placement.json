@@ -1,0 +1,116 @@
+{
+  "worktop_z": 0.9681211546,
+  "worktop_geom": "Counter_run_7",
+  "objects": {
+    "Mug": {
+      "label": "杯子",
+      "position": [
+        -0.405,
+        0.208,
+        0.9682411546
+      ],
+      "yaw_deg": -18,
+      "root_mj": 39,
+      "n_collision": 106
+    },
+    "Fork": {
+      "label": "餐叉",
+      "position": [
+        -0.286,
+        0.164,
+        0.9679731964773692
+      ],
+      "yaw_deg": 84,
+      "root_mj": 40,
+      "n_collision": 30
+    },
+    "Cassette": {
+      "label": "卷尺",
+      "position": [
+        -0.116,
+        0.2,
+        0.9682411546
+      ],
+      "yaw_deg": -14,
+      "root_mj": 41,
+      "n_collision": 12
+    },
+    "FixedJaw": {
+      "label": "剥线钳",
+      "position": [
+        0.257,
+        0.206,
+        0.9749221546
+      ],
+      "yaw_deg": 34,
+      "root_mj": 51,
+      "n_collision": 14
+    },
+    "Bolt": {
+      "label": "螺栓",
+      "position": [
+        0.368,
+        0.16,
+        0.9782011546
+      ],
+      "yaw_deg": 15,
+      "root_mj": 53,
+      "n_collision": 357
+    },
+    "Nut": {
+      "label": "螺母",
+      "position": [
+        0.42,
+        0.141,
+        0.9682011546
+      ],
+      "yaw_deg": 4,
+      "root_mj": 54,
+      "n_collision": 124
+    }
+  },
+  "original": [
+    "Low_01",
+    "Low_02",
+    "Low_03",
+    "Low_04",
+    "Low_05",
+    "Low_06",
+    "Low_07",
+    "Low_08",
+    "Low_09",
+    "Low_10",
+    "Low_11",
+    "Low_12",
+    "High_01",
+    "High_02",
+    "High_03",
+    "High_04",
+    "High_05",
+    "High_06",
+    "High_07",
+    "High_08",
+    "High_09",
+    "High_10",
+    "High_11",
+    "High_12",
+    "Yellow_station",
+    "Glass_display",
+    "Tent_1",
+    "Tent_2",
+    "Orchid_west",
+    "Orchid_center",
+    "Fern_west",
+    "Fern_east"
+  ],
+  "version": "3.17.0",
+  "sources": {
+    "alcove/simulation.xml": "d5ef80c53893bf15cafdb733c040f04b170475bd9341891aa9e07df8111a4241",
+    "handled5_v3/policy.json": "57afb208b7f64e2901f0da84bbfa2f4883745a1b335c980d5af6c2d03bc689d6",
+    "handled5_v3/inputs/mug.xml": "64cdc7e322d82a722b6230763f1c390222d81f45f85028311b28d6e1fffebcc6",
+    "handled5_v3/inputs/fork.xml": "f064d6b83c7f261b7cb0574f1bd607e2024cbf765414070be8eb8dfa80b897b4",
+    "handled5_v3/inputs/tape.xml": "0019e77f9c930b3b58a1363993ec800af73c504e4127aadb76b6d99404059c70",
+    "handled5_v3/models/spring.xml": "cfd9f5541f46c643880c9162074f0125b8134b471eab113733a5367a67853e09",
+    "handled5_v3/models/free.xml": "784a8ab4d9ce829330b5ebc8b368f4e0532a17e21cefaec8624f13edbcdec169"
+  }
+}

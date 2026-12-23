@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>木饰面陈列区 · 六件台面资产</title>
+<style>
+:root{--ink:#18382f;--bg:#f6f5f0;--line:#d6dbd2;--mut:#576c63;--pale:#e5ebe3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 system-ui,"Microsoft YaHei",sans-serif}main,header,footer{max-width:1330px;margin:auto;padding:0 4%}
+header,footer,.bar,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{height:74px;border-bottom:1px solid var(--line)}header b{letter-spacing:1px;font-size:14px}nav{display:flex;gap:25px}
+a{color:var(--ink);text-decoration:none;font-weight:600}a:hover{text-decoration:underline}small,.hint,p{color:var(--mut)}.mono,small,output{font:12px/1.6 ui-monospace,Consolas,monospace;letter-spacing:.06em}
+h1{font-size:clamp(30px,4vw,51px);font-weight:550;letter-spacing:-.035em;margin:23px 0 2px;line-height:1.3}h2{font-size:25px;font-weight:550;margin:4px 0 18px}h3{font-size:17px;margin:0 0 10px}
+p{margin:8px 0 16px}.intro{margin-bottom:22px}button,select,.download{font:inherit;font-size:14px;cursor:pointer;background:none;color:var(--ink);border:1px solid #bdc9be;padding:8px 14px;border-radius:7px;transition:background .16s}button:hover,.download:hover{background:var(--pale)}button.on,button.main{color:#fff;background:var(--ink);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 307px;gap:26px;align-items:start}
+figure{margin:0}#stage{position:relative;background:#252822;border-radius:12px;overflow:hidden;aspect-ratio:4/3;isolation:isolate}
+#stage img,#stage canvas,.comparison img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}#stage canvas{touch-action:none;cursor:grab}
+#stage canvas:active{cursor:grabbing}#label{position:absolute;bottom:13px;left:15px;color:white;background:#16241ed4;border-radius:4px;padding:4px 10px;font-size:12px;pointer-events:none}
+figcaption{margin-top:10px;display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mut)}aside{border-top:2px solid var(--ink)}
+section{border-top:1px solid var(--line);margin-top:38px;padding:27px 0 4px}
+.block{padding:15px 0;border-bottom:1px solid var(--line)}.choices{display:grid;gap:6px;grid-template-columns:1fr 1fr}aside .choices button{padding-inline:3px}aside p{font-size:13px;margin:9px 0 2px}
+.dim{display:flex;gap:21px;flex-wrap:wrap;margin-bottom:18px;font-size:13px}.dim b{font:22px Georgia;color:var(--ink);margin-right:4px}
+.controls{margin:11px 0 4px}.controls button{flex:1 1 auto}.controls output{min-width:55px;text-align:right}select,input{width:100%}input{accent-color:#275a48;cursor:pointer;margin:8px 0;display:block}
+.comparison{position:relative;overflow:hidden;aspect-ratio:4/3;border-radius:10px;background:#efece5;--cut:50%}.comparison .shot{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+.comparison::after{content:"";position:absolute;left:var(--cut);height:100%;width:2px;top:0;background:#fff;pointer-events:none}
+.comparison span{position:absolute;top:10px;background:#182821bd;padding:4px 11px;color:white;border-radius:4px;font-size:13px}
+.compareGrid,.three{display:grid;grid-template-columns:1fr 1fr;gap:26px}.three{grid-template-columns:repeat(3,1fr)}.three article{border-top:2px solid #799080;padding-top:14px}
+.download{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;padding:12px 15px}.downloads{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+footer{margin-top:38px;border-top:1px solid var(--line);padding-top:18px;padding-bottom:45px;font-size:13px;color:var(--mut)}
+@media(max-width:940px){.grid{grid-template-columns:minmax(0,1fr) 248px;gap:16px}.block{padding:10px 0}.three{gap:12px}}
+@media(max-width:750px){.grid,.compareGrid,.downloads,.three{grid-template-columns:1fr}header{height:auto;padding-block:14px}nav{gap:15px;font-size:13px}.dim{margin-bottom:10px;gap:12px}.grid{gap:12px}aside .choices{grid-template-columns:repeat(3,1fr)}.choices button{font-size:13px}.intro{margin-bottom:8px}figcaption{flex-wrap:wrap}.bar{gap:4px}.block{padding:14px 0}}
+
+#stage{aspect-ratio:5/3;background:#e4e1d9}
+#stage img{background:#282a25}
+.grid{grid-template-columns:minmax(0,1fr) 284px;gap:24px}
+main,header,footer{max-width:1500px}
+header{height:62px}.intro{margin-bottom:15px}.intro p{margin-bottom:5px}
+h1{font-size:clamp(26px,3vw,42px);margin:15px 0 4px}
+.block{padding:12px 0}h3{margin-bottom:8px;font-size:16px}.choices button,select{padding:6px 8px}
+details{margin:14px 0}code{font-size:.92em}
+@media(max-width:800px){.grid{grid-template-columns:1fr}header{height:auto}#stage{aspect-ratio:1.42}.dim{margin-bottom:3px}.choices{grid-template-columns:repeat(2,1fr)!important}}
+</style></head>
+<body><header><b>空间重建　/　台面装配</b><nav><a href="#sim">三维场景</a><a href="#check">接触检查</a><a href="#assets">模型文件</a></nav></header>
+<main><div class="bar intro"><div><h1>木饰面陈列区</h1><p>杯子、餐叉、卷尺、剥线钳、螺栓和螺母　·　由左至右摆放</p></div>
+<div class="dim"><span><b>6</b>件新增资产</span><span><b>14</b>个可移动物体</span><span><b>24</b>扇柜门</span></div></div>
+<div class="grid" id="sim">
+<figure><div id="stage"><img id="art" src="table.png" alt="台面六件资产近景"><canvas id="web" hidden></canvas><div id="label">CYCLES　/　台面近景</div></div>
+<figcaption><span id="caption">同一场景的离线渲染。选择三维视角可自由缩放、旋转。</span><a id="original" href="table.png" target="_blank">查看大图 ↗</a></figcaption></figure>
+<aside><div class="block"><h3>场景渲染</h3><div class="choices" id="gallery"><button data-img="table" class="on">台面近景</button><button data-img="wide">陈列区全景</button><button data-img="tools">工具细节</button><button data-img="hardware">螺纹细节</button></div></div>
+<div class="block"><h3>三维视角</h3><div class="choices" id="views"><button data-cam="Table">六件资产</button><button data-cam="Photo_2">整体空间</button><button data-cam="Cup">杯子与餐叉</button><button data-cam="Rule">卷尺</button><button data-cam="Spring">剥线钳</button><button data-cam="Hardware">螺栓与螺母</button></div>
+<p id="load">选择视角进入三维，拖动旋转、滚轮缩放。</p></div>
+<div class="block"><div class="bar"><h3>物理回放</h3><small>MuJoCo · 40 Hz</small></div>
+<select id="trial" aria-label="选择仿真"><option value="grip">剥线钳 · 施力与释放</option><option value="doors">24 扇柜门 · 开合</option><option value="push">右侧蕨类 · 水平推移</option></select>
+<div class="controls"><button class="main" id="play">播放</button><button id="restore">复位</button><output id="seconds">0.00 s</output></div>
+<input id="scrub" aria-label="拖动仿真时间" type="range" value="0" min="0" max="80"><p id="readout">播放或拖动时间轴查看仿真结果。</p></div></aside></div>
+<section id="check"><small>01　/　CONTACT</small><h2>台面与交互</h2><div class="three">
+<article><h3>六件独立资产</h3><p>每件都有独立的自由关节。六件均与同一石英台面接触，可单独施力抬起。螺栓头朝下，与螺母分开放置。</p></article>
+<article><h3>保留原有交互</h3><p>保留八件原有陈设。全部 24 扇柜门可开合，柜门测试中没有接触新增资产。剥线钳保留压簧与双柄运动。</p></article>
+<article><h3>卷尺与参数</h3><p>主场景的柔性尺带固定展长 10 cm。另有可收放版本，采用直线导向。质量、摩擦、弹簧等参数仍为仿真假设。</p></article></div></section>
+<section id="assets"><small>02　/　FILES</small><h2>模型与仿真文件</h2><div class="downloads">
+<a class="download" href="counter.blend">可编辑场景与灯光 <small>BLENDER ↗</small></a>
+<a class="download" href="counter.glb">完整三维场景 <small>GLB ↗</small></a>
+<a class="download" href="simulation.xml">柔性尺带场景 <small>MJCF ↗</small></a>
+<a class="download" href="reel.xml">可收放卷尺场景 <small>MJCF ↗</small></a>
+<a class="download" href="README.md">运行与操作说明 <small>README ↗</small></a>
+<a class="download" href="check.json">仿真检查记录 <small>JSON ↗</small></a></div>
+<p>网页展示三维视角和预先求解的轨迹。实时操作请保留整个目录，双击 <code>Open_MuJoCo.cmd</code>。控制方式见使用说明。</p></section></main>
+<footer>木饰面陈列区　·　六件资产装配版<span>+Z 向上　/　米制估计</span></footer>
+<script src="vendor/three.min.js"></script><script src="motion.js"></script><script src="viewer.js"></script></body></html>

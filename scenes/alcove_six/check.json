@@ -1,0 +1,95 @@
+{
+  "engine": "3.17.0",
+  "timestep": 0.00025,
+  "nv": 121,
+  "free_roots": 14,
+  "trials": {
+    "doors": {
+      "resting_on_table": [
+        "Mug",
+        "Fork",
+        "Cassette",
+        "FixedJaw",
+        "Bolt",
+        "Nut"
+      ],
+      "peak_overlap_mm": 0.3263572319124621,
+      "unintended_pairs": [],
+      "max_root_travel_after_0_5s_mm": 7.141941497971608e-06,
+      "min_peak_open_deg": 67.95356034850941,
+      "max_residual_door_deg": 0.08769910521704728,
+      "max_grip_deg": 8.021409131831526e-06,
+      "end_grip_deg": -8.021409131831526e-06,
+      "fern_mm": 0.0
+    },
+    "grip": {
+      "resting_on_table": [
+        "Mug",
+        "Fork",
+        "Cassette",
+        "FixedJaw",
+        "Bolt",
+        "Nut"
+      ],
+      "peak_overlap_mm": 0.3263572319124621,
+      "unintended_pairs": [],
+      "max_root_travel_after_0_5s_mm": 3.075002272913846,
+      "min_peak_open_deg": 0,
+      "max_residual_door_deg": 0.0,
+      "max_grip_deg": 23.00054786461026,
+      "end_grip_deg": 0.1752952915046851,
+      "fern_mm": 0.0
+    },
+    "push": {
+      "resting_on_table": [
+        "Mug",
+        "Fork",
+        "Cassette",
+        "FixedJaw",
+        "Bolt",
+        "Nut"
+      ],
+      "peak_overlap_mm": 0.3263572319124621,
+      "unintended_pairs": [],
+      "max_root_travel_after_0_5s_mm": 6.592369796222539e-06,
+      "min_peak_open_deg": 0,
+      "max_residual_door_deg": 0.0,
+      "max_grip_deg": 8.021409131831526e-06,
+      "end_grip_deg": -8.021409131831526e-06,
+      "fern_mm": 63.03112699999996
+    }
+  },
+  "lifts": {
+    "Mug": {
+      "force_N": 1.9227600000000002,
+      "up_mm": 7.897050000000072,
+      "others_mm": 4.5476361807502006e-10
+    },
+    "Fork": {
+      "force_N": 0.6278400000000001,
+      "up_mm": 7.897050000000072,
+      "others_mm": 1.7121227177258249e-06
+    },
+    "Cassette": {
+      "force_N": 3.539448,
+      "up_mm": 8.262895944020965,
+      "others_mm": 1.7121227177258249e-06
+    },
+    "FixedJaw": {
+      "force_N": 2.5113600000000003,
+      "up_mm": 7.634639439821789,
+      "others_mm": 1.7121227177258249e-06
+    },
+    "Bolt": {
+      "force_N": 0.43164,
+      "up_mm": 7.897050000000072,
+      "others_mm": 1.7121227177258249e-06
+    },
+    "Nut": {
+      "force_N": 0.204048,
+      "up_mm": 7.897050000000072,
+      "others_mm": 1.7121227177258249e-06
+    }
+  },
+  "errors": []
+}
