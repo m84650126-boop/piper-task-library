@@ -1,0 +1,173 @@
+{
+  "engine": "3.17.0",
+  "roles": [
+    "Low_01",
+    "Low_02",
+    "Low_03",
+    "Low_04",
+    "Low_05",
+    "Low_06",
+    "Low_07",
+    "Low_08",
+    "Low_09",
+    "Low_10",
+    "Low_11",
+    "Low_12",
+    "High_01",
+    "High_02",
+    "High_03",
+    "High_04",
+    "High_05",
+    "High_06",
+    "High_07",
+    "High_08",
+    "High_09",
+    "High_10",
+    "High_11",
+    "High_12",
+    "Yellow_station",
+    "Glass_display",
+    "Tent_1",
+    "Tent_2",
+    "Orchid_west",
+    "Orchid_center",
+    "Fern_west",
+    "Fern_east"
+  ],
+  "steps_Hz": [
+    240,
+    480
+  ],
+  "save_hz": 30,
+  "openKeys": [
+    "High_03",
+    "High_04",
+    "Low_09",
+    "Low_10"
+  ],
+  "results": {
+    "rest240": {
+      "initial_overlap_mm": 0,
+      "peak_overlap_mm": 0.3109375000000525,
+      "max_travel_mm": 0.26291232136521625,
+      "fern_dx_mm": 3.4305003282497637e-07,
+      "max_door_deg": 0.0,
+      "min_door_excursion_deg": 0.0,
+      "final_door_deg": 0.0,
+      "max_constraint_component": 743.0256102076975
+    },
+    "open240": {
+      "initial_overlap_mm": 0,
+      "peak_overlap_mm": 0.3109375000000525,
+      "max_travel_mm": 0.26291232136521625,
+      "fern_dx_mm": 3.4305003282497637e-07,
+      "max_door_deg": 67.95634949226455,
+      "min_door_excursion_deg": 0.0,
+      "final_door_deg": 0.09500063493573878,
+      "max_constraint_component": 743.0256102076975
+    },
+    "eachDoor240": {
+      "initial_overlap_mm": 0,
+      "peak_overlap_mm": 0.3109375000000525,
+      "max_travel_mm": 0.26291232136521625,
+      "fern_dx_mm": 3.4305003282497637e-07,
+      "max_door_deg": 67.95634949226455,
+      "min_door_excursion_deg": 67.95459187422763,
+      "final_door_deg": 0.09500063493573878,
+      "max_constraint_component": 743.0256102076975
+    },
+    "push240": {
+      "initial_overlap_mm": 0,
+      "peak_overlap_mm": 0.3948760675113183,
+      "max_travel_mm": 61.537347434577256,
+      "fern_dx_mm": 61.536851263182704,
+      "max_door_deg": 0.0,
+      "min_door_excursion_deg": 0.0,
+      "final_door_deg": 0.0,
+      "max_constraint_component": 743.0256102076975
+    },
+    "pull240": {
+      "initial_overlap_mm": 0,
+      "peak_overlap_mm": 0.46450145734089343,
+      "max_travel_mm": 61.50592643916878,
+      "fern_dx_mm": -61.50563071480969,
+      "max_door_deg": 0.0,
+      "min_door_excursion_deg": 0.0,
+      "final_door_deg": 0.0,
+      "max_constraint_component": 743.0256102076975
+    },
+    "rest480": {
+      "initial_overlap_mm": 0,
+      "peak_overlap_mm": 0.1334116788523909,
+      "max_travel_mm": 0.21301485102831474,
+      "fern_dx_mm": -1.2648975755702452e-06,
+      "max_door_deg": 0.0,
+      "min_door_excursion_deg": 0.0,
+      "final_door_deg": 0.0,
+      "max_constraint_component": 697.5075227891023
+    },
+    "open480": {
+      "initial_overlap_mm": 0,
+      "peak_overlap_mm": 0.1334116788523909,
+      "max_travel_mm": 0.21301485102831474,
+      "fern_dx_mm": -1.2648975755702452e-06,
+      "max_door_deg": 67.95590826576434,
+      "min_door_excursion_deg": 0.0,
+      "final_door_deg": 0.10152641923620184,
+      "max_constraint_component": 697.5075227891023
+    },
+    "eachDoor480": {
+      "initial_overlap_mm": 0,
+      "peak_overlap_mm": 0.1334116788523909,
+      "max_travel_mm": 0.21301485102831474,
+      "fern_dx_mm": -1.2648975755702452e-06,
+      "max_door_deg": 67.95590826576434,
+      "min_door_excursion_deg": 67.95407173247189,
+      "final_door_deg": 0.10152641923620184,
+      "max_constraint_component": 697.5075227891023
+    },
+    "push480": {
+      "initial_overlap_mm": 0,
+      "peak_overlap_mm": 0.20140179577909922,
+      "max_travel_mm": 61.56544510562109,
+      "fern_dx_mm": 61.56499057719744,
+      "max_door_deg": 0.0,
+      "min_door_excursion_deg": 0.0,
+      "final_door_deg": 0.0,
+      "max_constraint_component": 697.5075227891023
+    },
+    "pull480": {
+      "initial_overlap_mm": 0,
+      "peak_overlap_mm": 0.17887558168316886,
+      "max_travel_mm": 61.642094744016156,
+      "fern_dx_mm": -61.64103548703848,
+      "max_door_deg": 0.0,
+      "min_door_excursion_deg": 0.0,
+      "final_door_deg": 0.0,
+      "max_constraint_component": 697.5075227891023
+    }
+  },
+  "warning": "Uncalibrated engineering priors, collision proxy only. No target force measurements.",
+  "delta": {
+    "rest": {
+      "end_pos_mm": 0.0026719042918607622,
+      "end_angle_deg": 0.00038208636203064495
+    },
+    "open": {
+      "end_pos_mm": 0.0026719042918607622,
+      "end_angle_deg": 0.0065257842251666325
+    },
+    "eachDoor": {
+      "end_pos_mm": 0.0026719042918607622,
+      "end_angle_deg": 0.0065257842251666325
+    },
+    "push": {
+      "end_pos_mm": 0.37284063397482703,
+      "end_angle_deg": 0.2758099377171774
+    },
+    "pull": {
+      "end_pos_mm": 0.34541915794337025,
+      "end_angle_deg": 0.222537344751681
+    }
+  }
+}

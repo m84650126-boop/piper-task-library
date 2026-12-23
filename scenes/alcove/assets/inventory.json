@@ -1,0 +1,386 @@
+{
+  "Low_01": {
+    "kind": "hinge",
+    "mass_prior_kg": 6.55,
+    "source_position_xyz_m": [
+      -3.355987067714555,
+      0,
+      0.5179602596233098
+    ],
+    "triangles": 1620,
+    "glb": "Low_01.glb",
+    "mjcf": "Low_01.xml"
+  },
+  "Low_02": {
+    "kind": "hinge",
+    "mass_prior_kg": 6.55,
+    "source_position_xyz_m": [
+      -2.24399137847637,
+      0,
+      0.5179602596233098
+    ],
+    "triangles": 1620,
+    "glb": "Low_02.glb",
+    "mjcf": "Low_02.xml"
+  },
+  "Low_03": {
+    "kind": "hinge",
+    "mass_prior_kg": 6.55,
+    "source_position_xyz_m": [
+      -2.23599137847637,
+      0,
+      0.5179602596233098
+    ],
+    "triangles": 1620,
+    "glb": "Low_03.glb",
+    "mjcf": "Low_03.xml"
+  },
+  "Low_04": {
+    "kind": "hinge",
+    "mass_prior_kg": 6.55,
+    "source_position_xyz_m": [
+      -1.123995689238185,
+      0,
+      0.5179602596233098
+    ],
+    "triangles": 1620,
+    "glb": "Low_04.glb",
+    "mjcf": "Low_04.xml"
+  },
+  "Low_05": {
+    "kind": "hinge",
+    "mass_prior_kg": 6.55,
+    "source_position_xyz_m": [
+      -1.115995689238185,
+      0,
+      0.5179602596233098
+    ],
+    "triangles": 1620,
+    "glb": "Low_05.glb",
+    "mjcf": "Low_05.xml"
+  },
+  "Low_06": {
+    "kind": "hinge",
+    "mass_prior_kg": 6.55,
+    "source_position_xyz_m": [
+      -0.0040000000000000036,
+      0,
+      0.5179602596233098
+    ],
+    "triangles": 1620,
+    "glb": "Low_06.glb",
+    "mjcf": "Low_06.xml"
+  },
+  "Low_07": {
+    "kind": "hinge",
+    "mass_prior_kg": 6.55,
+    "source_position_xyz_m": [
+      0.004,
+      0,
+      0.5179602596233098
+    ],
+    "triangles": 1620,
+    "glb": "Low_07.glb",
+    "mjcf": "Low_07.xml"
+  },
+  "Low_08": {
+    "kind": "hinge",
+    "mass_prior_kg": 6.55,
+    "source_position_xyz_m": [
+      1.115995689238185,
+      0,
+      0.5179602596233098
+    ],
+    "triangles": 1620,
+    "glb": "Low_08.glb",
+    "mjcf": "Low_08.xml"
+  },
+  "Low_09": {
+    "kind": "hinge",
+    "mass_prior_kg": 6.55,
+    "source_position_xyz_m": [
+      1.123995689238185,
+      0,
+      0.5179602596233098
+    ],
+    "triangles": 1620,
+    "glb": "Low_09.glb",
+    "mjcf": "Low_09.xml"
+  },
+  "Low_10": {
+    "kind": "hinge",
+    "mass_prior_kg": 6.55,
+    "source_position_xyz_m": [
+      2.23599137847637,
+      0,
+      0.5179602596233098
+    ],
+    "triangles": 1620,
+    "glb": "Low_10.glb",
+    "mjcf": "Low_10.xml"
+  },
+  "Low_11": {
+    "kind": "hinge",
+    "mass_prior_kg": 6.55,
+    "source_position_xyz_m": [
+      2.24399137847637,
+      0,
+      0.5179602596233098
+    ],
+    "triangles": 1620,
+    "glb": "Low_11.glb",
+    "mjcf": "Low_11.xml"
+  },
+  "Low_12": {
+    "kind": "hinge",
+    "mass_prior_kg": 6.55,
+    "source_position_xyz_m": [
+      3.355987067714555,
+      0,
+      0.5179602596233098
+    ],
+    "triangles": 1620,
+    "glb": "Low_12.glb",
+    "mjcf": "Low_12.xml"
+  },
+  "High_01": {
+    "kind": "hinge",
+    "mass_prior_kg": 7.05,
+    "source_position_xyz_m": [
+      -3.355987067714555,
+      -0.004446035233002538,
+      2.432429954177116
+    ],
+    "triangles": 1620,
+    "glb": "High_01.glb",
+    "mjcf": "High_01.xml"
+  },
+  "High_02": {
+    "kind": "hinge",
+    "mass_prior_kg": 7.05,
+    "source_position_xyz_m": [
+      -2.24399137847637,
+      -0.004446035233002538,
+      2.432429954177116
+    ],
+    "triangles": 1620,
+    "glb": "High_02.glb",
+    "mjcf": "High_02.xml"
+  },
+  "High_03": {
+    "kind": "hinge",
+    "mass_prior_kg": 7.05,
+    "source_position_xyz_m": [
+      -2.23599137847637,
+      -0.004446035233002538,
+      2.432429954177116
+    ],
+    "triangles": 1620,
+    "glb": "High_03.glb",
+    "mjcf": "High_03.xml"
+  },
+  "High_04": {
+    "kind": "hinge",
+    "mass_prior_kg": 7.05,
+    "source_position_xyz_m": [
+      -1.123995689238185,
+      -0.004446035233002538,
+      2.432429954177116
+    ],
+    "triangles": 1620,
+    "glb": "High_04.glb",
+    "mjcf": "High_04.xml"
+  },
+  "High_05": {
+    "kind": "hinge",
+    "mass_prior_kg": 7.05,
+    "source_position_xyz_m": [
+      -1.115995689238185,
+      -0.004446035233002538,
+      2.432429954177116
+    ],
+    "triangles": 1620,
+    "glb": "High_05.glb",
+    "mjcf": "High_05.xml"
+  },
+  "High_06": {
+    "kind": "hinge",
+    "mass_prior_kg": 7.05,
+    "source_position_xyz_m": [
+      -0.0040000000000000036,
+      -0.004446035233002538,
+      2.432429954177116
+    ],
+    "triangles": 1620,
+    "glb": "High_06.glb",
+    "mjcf": "High_06.xml"
+  },
+  "High_07": {
+    "kind": "hinge",
+    "mass_prior_kg": 7.05,
+    "source_position_xyz_m": [
+      0.004,
+      -0.004446035233002538,
+      2.432429954177116
+    ],
+    "triangles": 1620,
+    "glb": "High_07.glb",
+    "mjcf": "High_07.xml"
+  },
+  "High_08": {
+    "kind": "hinge",
+    "mass_prior_kg": 7.05,
+    "source_position_xyz_m": [
+      1.115995689238185,
+      -0.004446035233002538,
+      2.432429954177116
+    ],
+    "triangles": 1620,
+    "glb": "High_08.glb",
+    "mjcf": "High_08.xml"
+  },
+  "High_09": {
+    "kind": "hinge",
+    "mass_prior_kg": 7.05,
+    "source_position_xyz_m": [
+      1.123995689238185,
+      -0.004446035233002538,
+      2.432429954177116
+    ],
+    "triangles": 1620,
+    "glb": "High_09.glb",
+    "mjcf": "High_09.xml"
+  },
+  "High_10": {
+    "kind": "hinge",
+    "mass_prior_kg": 7.05,
+    "source_position_xyz_m": [
+      2.23599137847637,
+      -0.004446035233002538,
+      2.432429954177116
+    ],
+    "triangles": 1620,
+    "glb": "High_10.glb",
+    "mjcf": "High_10.xml"
+  },
+  "High_11": {
+    "kind": "hinge",
+    "mass_prior_kg": 7.05,
+    "source_position_xyz_m": [
+      2.24399137847637,
+      -0.004446035233002538,
+      2.432429954177116
+    ],
+    "triangles": 1620,
+    "glb": "High_11.glb",
+    "mjcf": "High_11.xml"
+  },
+  "High_12": {
+    "kind": "hinge",
+    "mass_prior_kg": 7.05,
+    "source_position_xyz_m": [
+      3.355987067714555,
+      -0.004446035233002538,
+      2.432429954177116
+    ],
+    "triangles": 1620,
+    "glb": "High_12.glb",
+    "mjcf": "High_12.xml"
+  },
+  "Yellow_station": {
+    "kind": "free",
+    "mass_prior_kg": 6.8,
+    "source_position_xyz_m": [
+      1.483,
+      0.574,
+      0.9682711545850649
+    ],
+    "triangles": 31564,
+    "glb": "Yellow_station.glb",
+    "mjcf": "Yellow_station.xml"
+  },
+  "Glass_display": {
+    "kind": "free",
+    "mass_prior_kg": 22,
+    "source_position_xyz_m": [
+      2.016,
+      0.534,
+      0.9683211545850648
+    ],
+    "triangles": 16260,
+    "glb": "Glass_display.glb",
+    "mjcf": "Glass_display.xml"
+  },
+  "Tent_1": {
+    "kind": "free",
+    "mass_prior_kg": 0.033,
+    "source_position_xyz_m": [
+      -1.558,
+      0.703,
+      0.9683211545850648
+    ],
+    "triangles": 900,
+    "glb": "Tent_1.glb",
+    "mjcf": "Tent_1.xml"
+  },
+  "Tent_2": {
+    "kind": "free",
+    "mass_prior_kg": 0.033,
+    "source_position_xyz_m": [
+      -0.414,
+      0.703,
+      0.9683211545850648
+    ],
+    "triangles": 900,
+    "glb": "Tent_2.glb",
+    "mjcf": "Tent_2.xml"
+  },
+  "Orchid_west": {
+    "kind": "free",
+    "mass_prior_kg": 4.6,
+    "source_position_xyz_m": [
+      -3.039,
+      0.452,
+      0.9682711545850649
+    ],
+    "triangles": 90234,
+    "glb": "Orchid_west.glb",
+    "mjcf": "Orchid_west.xml"
+  },
+  "Orchid_center": {
+    "kind": "free",
+    "mass_prior_kg": 3.45,
+    "source_position_xyz_m": [
+      -0.748,
+      0.535,
+      0.9682711545850649
+    ],
+    "triangles": 103084,
+    "glb": "Orchid_center.glb",
+    "mjcf": "Orchid_center.xml"
+  },
+  "Fern_west": {
+    "kind": "free",
+    "mass_prior_kg": 1.12,
+    "source_position_xyz_m": [
+      -2.323,
+      0.527,
+      0.9682711545850649
+    ],
+    "triangles": 27374,
+    "glb": "Fern_west.glb",
+    "mjcf": "Fern_west.xml"
+  },
+  "Fern_east": {
+    "kind": "free",
+    "mass_prior_kg": 1.12,
+    "source_position_xyz_m": [
+      0.338,
+      0.475,
+      0.9682711545850649
+    ],
+    "triangles": 27374,
+    "glb": "Fern_east.glb",
+    "mjcf": "Fern_east.xml"
+  }
+}

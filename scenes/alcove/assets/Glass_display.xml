@@ -1,0 +1,50 @@
+<mujoco model="Glass_display">
+  <compiler angle="radian" autolimits="true" inertiafromgeom="auto" />
+  <option timestep="0.0020833333333333333" integrator="implicitfast" gravity="0 0 -9.81" iterations="80" cone="elliptic" />
+  <asset>
+    <material name="chrome" rgba="0.6470588235 0.6156862745 0.5725490196 1" specular="0.46" shininess="0.6899999976158142" />
+    <material name="track" rgba="0.07058823529 0.09411764706 0.1254901961 1" specular="0.46" shininess="0.5099999904632568" />
+    <material name="silver" rgba="0.8588235294 0.8745098039 0.8862745098 1" specular="0.46" shininess="0.7800000011920929" />
+    <material name="black" rgba="0.0431372549 0.06666666667 0.09411764706 1" specular="0.16" shininess="0.42000001668930054" />
+    <material name="blueblack" rgba="0.1411764706 0.1607843137 0.2039215686 1" specular="0.46" shininess="0.8449999988079071" />
+    <material name="glass" rgba="0.6784313725 0.7568627451 0.8 0.2" specular="0.16" shininess="0.9510000012814999" />
+    <material name="blacksteel" rgba="0.05882352941 0.07843137255 0.1058823529 1" specular="0.46" shininess="0.8100000023841858" />
+    <mesh name="Glass_display__glass" file="../mesh/Glass_display__glass.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Glass_display__blacksteel" file="../mesh/Glass_display__blacksteel.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Glass_display__blueblack" file="../mesh/Glass_display__blueblack.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Glass_display__silver" file="../mesh/Glass_display__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Glass_display__track" file="../mesh/Glass_display__track.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Glass_display__black" file="../mesh/Glass_display__black.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Glass_display__chrome" file="../mesh/Glass_display__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+  </asset>
+  <worldbody>
+    <body name="Glass_display" pos="0 0 0">
+      <freejoint name="Glass_display_q" />
+      <inertial mass="22" pos="0 0 0.31201" diaginertia="1.394427833 1.432971833 0.703956" />
+      <geom name="Glass_display_0" pos="-0.179 -0.17 0.009" type="cylinder" size="0.021 0.009" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_1" pos="-0.211 -0.196 0.384" type="box" size="0.0145 0.016 0.307" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_2" pos="-0.179 0.17 0.009" type="cylinder" size="0.021 0.009" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_3" pos="-0.211 0.196 0.384" type="box" size="0.0145 0.016 0.307" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_4" pos="-0.213 0 0.417" type="box" size="0.0025 0.184 0.245" euler="0 0 0" rgba="0.6784313725 0.7568627451 0.8 0.2" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_5" pos="0.179 -0.17 0.009" type="cylinder" size="0.021 0.009" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_6" pos="0.211 -0.196 0.384" type="box" size="0.0145 0.016 0.307" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_7" pos="0.179 0.17 0.009" type="cylinder" size="0.021 0.009" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_8" pos="0.211 0.196 0.384" type="box" size="0.0145 0.016 0.307" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_9" pos="0.213 0 0.417" type="box" size="0.0025 0.184 0.245" euler="0 0 0" rgba="0.6784313725 0.7568627451 0.8 0.2" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_10" pos="0 0 0.094" type="box" size="0.225 0.2125 0.0775" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_11" pos="0 0.02 0.701" type="box" size="0.2235 0.1985 0.053" euler="0 0 0" rgba="0.1411764706 0.1607843137 0.2039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_12" pos="0 -0.188 0.695" type="box" size="0.224 0.027 0.051" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_13" pos="0 0.204 0.412" type="box" size="0.185 0.003 0.242" euler="0 0 0" rgba="0.6784313725 0.7568627451 0.8 0.2" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_14" pos="0 0 0.293" type="box" size="0.1985 0.17 0.0035" euler="0 0 0" rgba="0.8588235294 0.8745098039 0.8862745098 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_15" pos="0 0 0.456" type="box" size="0.1985 0.17 0.0035" euler="0 0 0" rgba="0.8588235294 0.8745098039 0.8862745098 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_16" pos="0 -0.214 0.416" type="box" size="0.188 0.004 0.226" euler="0 0 0" rgba="0.6784313725 0.7568627451 0.8 0.2" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Glass_display__glass" type="mesh" mesh="Glass_display__glass" material="glass" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Glass_display__blacksteel" type="mesh" mesh="Glass_display__blacksteel" material="blacksteel" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Glass_display__blueblack" type="mesh" mesh="Glass_display__blueblack" material="blueblack" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Glass_display__silver" type="mesh" mesh="Glass_display__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Glass_display__track" type="mesh" mesh="Glass_display__track" material="track" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Glass_display__black" type="mesh" mesh="Glass_display__black" material="black" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Glass_display__chrome" type="mesh" mesh="Glass_display__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,40 @@
+<mujoco model="Fern_west">
+  <compiler angle="radian" autolimits="true" inertiafromgeom="auto" />
+  <option timestep="0.0020833333333333333" integrator="implicitfast" gravity="0 0 -9.81" iterations="80" cone="elliptic" />
+  <asset>
+    <material name="bone" rgba="0.9568627451 0.9450980392 0.9215686275 1" specular="0.16" shininess="0.7249999940395355" />
+    <material name="soil" rgba="0.1960784314 0.1450980392 0.08235294118 1" specular="0.16" shininess="0.050000011920928955" />
+    <material name="stem" rgba="0.1647058824 0.2039215686 0.07450980392 1" specular="0.16" shininess="0.3799999952316284" />
+    <material name="frond0" rgba="0.1607843137 0.337254902 0.1254901961 1" specular="0.16" shininess="0.4599999785423279" />
+    <material name="frond1" rgba="0.262745098 0.4470588235 0.1764705882 1" specular="0.16" shininess="0.4599999785423279" />
+    <material name="frond2" rgba="0.2784313725 0.4941176471 0.1960784314 1" specular="0.16" shininess="0.4599999785423279" />
+    <material name="frond3" rgba="0.3960784314 0.5411764706 0.2274509804 1" specular="0.16" shininess="0.4599999785423279" />
+    <material name="frond4" rgba="0.4039215686 0.5803921569 0.2745098039 1" specular="0.16" shininess="0.4599999785423279" />
+    <material name="frond5" rgba="0.1529411765 0.337254902 0.1529411765 1" specular="0.16" shininess="0.4599999785423279" />
+    <mesh name="Fern_west__bone" file="../mesh/Fern_west__bone.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__frond0" file="../mesh/Fern_west__frond0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__frond1" file="../mesh/Fern_west__frond1.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__frond2" file="../mesh/Fern_west__frond2.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__frond3" file="../mesh/Fern_west__frond3.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__frond4" file="../mesh/Fern_west__frond4.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__frond5" file="../mesh/Fern_west__frond5.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__stem" file="../mesh/Fern_west__stem.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__soil" file="../mesh/Fern_west__soil.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+  </asset>
+  <worldbody>
+    <body name="Fern_west" pos="0 0 0">
+      <freejoint name="Fern_west_q" />
+      <inertial mass="1.12" pos="0 0 0.08364" diaginertia="0.00690816 0.007253493333 0.006393333333" />
+      <geom name="Fern_west_0" pos="0 0 0.1" type="cylinder" size="0.081 0.1" euler="0 0 0" rgba="0.9568627451 0.9450980392 0.9215686275 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Fern_west__bone" type="mesh" mesh="Fern_west__bone" material="bone" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__frond0" type="mesh" mesh="Fern_west__frond0" material="frond0" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__frond1" type="mesh" mesh="Fern_west__frond1" material="frond1" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__frond2" type="mesh" mesh="Fern_west__frond2" material="frond2" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__frond3" type="mesh" mesh="Fern_west__frond3" material="frond3" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__frond4" type="mesh" mesh="Fern_west__frond4" material="frond4" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__frond5" type="mesh" mesh="Fern_west__frond5" material="frond5" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__stem" type="mesh" mesh="Fern_west__stem" material="stem" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__soil" type="mesh" mesh="Fern_west__soil" material="soil" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+  </worldbody>
+</mujoco>

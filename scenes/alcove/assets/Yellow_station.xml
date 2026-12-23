@@ -1,0 +1,39 @@
+<mujoco model="Yellow_station">
+  <compiler angle="radian" autolimits="true" inertiafromgeom="auto" />
+  <option timestep="0.0020833333333333333" integrator="implicitfast" gravity="0 0 -9.81" iterations="80" cone="elliptic" />
+  <asset>
+    <material name="black" rgba="0.0431372549 0.06666666667 0.09411764706 1" specular="0.16" shininess="0.42000001668930054" />
+    <material name="led" rgba="1 0.9921568627 0.9803921569 1" specular="0.16" shininess="0.8299999982118607" emission="1.0" />
+    <material name="honey" rgba="0.6784313725 0.462745098 0.03137254902 1" specular="0.16" shininess="0.6899999976158142" />
+    <material name="lemon" rgba="1 0.7960784314 0 1" specular="0.16" shininess="0.6520000100135803" />
+    <texture type="2d" file="../mesh/brand.png" name="tex_brand" />
+    <material name="brand" rgba="1 1 1 1" specular="0.16" shininess="0.6800000071525574" texture="tex_brand" />
+    <material name="stroke" rgba="0.9294117647 0.6705882353 0.01960784314 1" specular="0.16" shininess="0.6599999964237213" />
+    <material name="bone" rgba="0.9568627451 0.9450980392 0.9215686275 1" specular="0.16" shininess="0.7249999940395355" />
+    <mesh name="Yellow_station__honey" file="../mesh/Yellow_station__honey.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Yellow_station__lemon" file="../mesh/Yellow_station__lemon.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Yellow_station__led" file="../mesh/Yellow_station__led.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Yellow_station__brand" file="../mesh/Yellow_station__brand.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Yellow_station__black" file="../mesh/Yellow_station__black.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Yellow_station__stroke" file="../mesh/Yellow_station__stroke.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Yellow_station__bone" file="../mesh/Yellow_station__bone.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+  </asset>
+  <worldbody>
+    <body name="Yellow_station" pos="0 0 0">
+      <freejoint name="Yellow_station_q" />
+      <inertial mass="6.8" pos="0 0 0.16523" diaginertia="0.1380592667 0.1440568667 0.0980526" />
+      <geom name="Yellow_station_0" pos="0 0 0.204" type="box" size="0.15 0.1275 0.1985" euler="0 0 0" rgba="1 0.7960784314 0 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Yellow_station_1" pos="-0.112 -0.092 0.003" type="cylinder" size="0.014 0.003" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Yellow_station_2" pos="-0.112 0.092 0.003" type="cylinder" size="0.014 0.003" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Yellow_station_3" pos="0.112 -0.092 0.003" type="cylinder" size="0.014 0.003" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Yellow_station_4" pos="0.112 0.092 0.003" type="cylinder" size="0.014 0.003" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Yellow_station__honey" type="mesh" mesh="Yellow_station__honey" material="honey" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Yellow_station__lemon" type="mesh" mesh="Yellow_station__lemon" material="lemon" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Yellow_station__led" type="mesh" mesh="Yellow_station__led" material="led" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Yellow_station__brand" type="mesh" mesh="Yellow_station__brand" material="brand" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Yellow_station__black" type="mesh" mesh="Yellow_station__black" material="black" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Yellow_station__stroke" type="mesh" mesh="Yellow_station__stroke" material="stroke" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Yellow_station__bone" type="mesh" mesh="Yellow_station__bone" material="bone" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+  </worldbody>
+</mujoco>

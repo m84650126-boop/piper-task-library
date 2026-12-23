@@ -1,0 +1,285 @@
+<mujoco model="Counter gallery">
+  <compiler angle="radian" autolimits="true" />
+  <option timestep="0.0020833333333333333" integrator="implicitfast" gravity="0 0 -9.81" iterations="80" cone="elliptic" />
+  <visual>
+    <global azimuth="90" elevation="-6" offwidth="1440" offheight="1080" />
+    <map znear=".001" zfar="30" />
+  </visual>
+  <statistic center="0 0 1.54" extent="5.1" />
+  <worldbody>
+    <light pos="-1 -2 3.2" dir="0 1 -1" directional="true" diffuse=".65 .65 .65" />
+    <light pos="2.3 -1 2.6" dir="-.2 .75 -.95" diffuse=".32 .36 .41" castshadow="false" />
+    <camera name="Photo_1" pos="-0.3791436655 -3.220402479 1.722663149" xyaxes="0.999632724 0.02581598782 0.008243292712 -0.008837554624 0.02299028388 0.9996966262" fovy="75.1444954194097" />
+    <camera name="Photo_2" pos="0.08286453618 -3.820576747 1.762411878" xyaxes="0.9999330721 0.007738617058 -0.008600299735 0.008796133555 -0.02563830044 0.9996325853" fovy="75.8285448109167" />
+    <body name="Envelope" pos="0 0 0">
+      <geom name="Envelope_0" pos="0 -3.75 -0.025" type="box" size="4.42 4.9 0.025" euler="0 0 0" rgba="0.662745098 0.6588235294 0.6666666667 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Envelope_1" pos="0 0.09191591737 0.05839968233" type="box" size="3.359987068 0.09 0.05839968233" euler="0 0 0" rgba="0.4901960784 0.5058823529 0.5215686275 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Envelope_2" pos="-3.574987068 0.39 1.59" type="box" size="0.207 0.404 1.575" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Envelope_3" pos="-3.371987068 0.396 1.59" type="box" size="0.012 0.4245 1.59" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Envelope_4" pos="3.574987068 0.39 1.59" type="box" size="0.207 0.404 1.575" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Envelope_5" pos="3.371987068 0.396 1.59" type="box" size="0.012 0.4245 1.59" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Envelope_6" pos="3.809987068 0.066 1.6" type="box" size="0.047 0.046 1.6" euler="0 0 0" rgba="0.07058823529 0.09411764706 0.1254901961 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Envelope_7" pos="3.794987068 -0.38 1.55" type="box" size="0.0355 0.046 1.6" euler="0 0 0" rgba="0.07058823529 0.09411764706 0.1254901961 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Counter_run" pos="0 0 0">
+      <geom name="Counter_run_0" pos="0 0.8481350618 1.6" type="box" size="3.359987068 0.025 1.585" euler="0 0 0" rgba="0.1294117647 0.09803921569 0.07450980392 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_1" pos="-2.799989223 0.8191350618 1.456459913" type="box" size="0.5592978446 0.01 0.508338758" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_2" pos="-1.679993534 0.8191350618 1.456459913" type="box" size="0.5592978446 0.01 0.508338758" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_3" pos="-0.5599978446 0.8191350618 1.456459913" type="box" size="0.5592978446 0.01 0.508338758" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_4" pos="0.5599978446 0.8191350618 1.456459913" type="box" size="0.5592978446 0.01 0.508338758" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_5" pos="1.679993534 0.8191350618 1.456459913" type="box" size="0.5592978446 0.01 0.508338758" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_6" pos="2.799989223 0.8191350618 1.456459913" type="box" size="0.5592978446 0.01 0.508338758" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_7" pos="0 0.3920675309 0.9521211546" type="box" size="3.359987068 0.4170675309 0.016" euler="0 0 0" rgba="0.9254901961 0.9333333333 0.9294117647 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_8" pos="-1.679993534 0.119 3.135030619" type="box" size="1.678493534 0.115 0.2149693812" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_9" pos="1.679993534 0.119 3.135030619" type="box" size="1.678493534 0.115 0.2149693812" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_10" pos="0 0.8051350618 0.5179602596" type="box" size="3.359987068 0.009 0.401160895" euler="0 0 0" rgba="0.7254901961 0.5803921569 0.4431372549 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_11" pos="0 0.4205675309 0.1257993647" type="box" size="3.359987068 0.3885675309 0.009" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_12" pos="0 0.4205675309 0.5179602596" type="box" size="3.359987068 0.3885675309 0.009" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_13" pos="0 0.4205675309 0.9091211546" type="box" size="3.359987068 0.3885675309 0.009" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_14" pos="-3.359987068 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_15" pos="-2.799989223 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_16" pos="-2.239991378 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_17" pos="-1.679993534 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_18" pos="-1.119995689 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_19" pos="-0.5599978446 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_20" pos="0 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_21" pos="0.5599978446 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_22" pos="1.119995689 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_23" pos="1.679993534 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_24" pos="2.239991378 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_25" pos="2.799989223 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Counter_run_26" pos="3.359987068 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Low_01" pos="-3.355987068 0 0.5179602596">
+      <joint name="Low_01_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_01_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Low_02" pos="-2.243991378 0 0.5179602596">
+      <joint name="Low_02_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="-0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_02_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Low_03" pos="-2.235991378 0 0.5179602596">
+      <joint name="Low_03_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_03_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Low_04" pos="-1.123995689 0 0.5179602596">
+      <joint name="Low_04_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="-0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_04_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Low_05" pos="-1.115995689 0 0.5179602596">
+      <joint name="Low_05_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_05_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Low_06" pos="-0.004 0 0.5179602596">
+      <joint name="Low_06_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="-0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_06_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Low_07" pos="0.004 0 0.5179602596">
+      <joint name="Low_07_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_07_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Low_08" pos="1.115995689 0 0.5179602596">
+      <joint name="Low_08_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="-0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_08_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Low_09" pos="1.123995689 0 0.5179602596">
+      <joint name="Low_09_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_09_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Low_10" pos="2.235991378 0 0.5179602596">
+      <joint name="Low_10_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="-0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_10_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Low_11" pos="2.243991378 0 0.5179602596">
+      <joint name="Low_11_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_11_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Low_12" pos="3.355987068 0 0.5179602596">
+      <joint name="Low_12_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="-0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_12_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Lower_rails" pos="0 0 0">
+      <geom name="Lower_rails_0" pos="0 0.8051350618 2.432429954" type="box" size="3.359987068 0.009 0.4876312835" euler="0 0 0" rgba="0.7254901961 0.5803921569 0.4431372549 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_1" pos="0 0.4183445133 1.953798671" type="box" size="3.359987068 0.3907905485 0.009" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_2" pos="0 0.4183445133 2.432429954" type="box" size="3.359987068 0.3907905485 0.009" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_3" pos="0 0.4183445133 2.910061238" type="box" size="3.359987068 0.3907905485 0.009" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_4" pos="-3.359987068 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_5" pos="-2.799989223 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_6" pos="-2.239991378 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_7" pos="-1.679993534 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_8" pos="-1.119995689 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_9" pos="-0.5599978446 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_10" pos="0 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_11" pos="0.5599978446 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_12" pos="1.119995689 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_13" pos="1.679993534 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_14" pos="2.239991378 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_15" pos="2.799989223 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Lower_rails_16" pos="3.359987068 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="High_01" pos="-3.355987068 -0.004446035233 2.432429954">
+      <joint name="High_01_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_01_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="High_02" pos="-2.243991378 -0.004446035233 2.432429954">
+      <joint name="High_02_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="-0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_02_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="High_03" pos="-2.235991378 -0.004446035233 2.432429954">
+      <joint name="High_03_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_03_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="High_04" pos="-1.123995689 -0.004446035233 2.432429954">
+      <joint name="High_04_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="-0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_04_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="High_05" pos="-1.115995689 -0.004446035233 2.432429954">
+      <joint name="High_05_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_05_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="High_06" pos="-0.004 -0.004446035233 2.432429954">
+      <joint name="High_06_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="-0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_06_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="High_07" pos="0.004 -0.004446035233 2.432429954">
+      <joint name="High_07_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_07_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="High_08" pos="1.115995689 -0.004446035233 2.432429954">
+      <joint name="High_08_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="-0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_08_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="High_09" pos="1.123995689 -0.004446035233 2.432429954">
+      <joint name="High_09_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_09_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="High_10" pos="2.235991378 -0.004446035233 2.432429954">
+      <joint name="High_10_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="-0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_10_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="High_11" pos="2.243991378 -0.004446035233 2.432429954">
+      <joint name="High_11_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_11_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="High_12" pos="3.355987068 -0.004446035233 2.432429954">
+      <joint name="High_12_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="-0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_12_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Upper_rails" pos="0 0 0" />
+    <body name="Underlight" pos="0 0 0" />
+    <body name="Soffit" pos="0 0 0">
+      <geom name="Soffit_0" pos="0 -0.476 3.187" type="box" size="4.5 0.09 0.2385" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Soffit_1" pos="0 -0.476 2.946" type="box" size="4.47 0.09 0.009" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Yellow_station" pos="1.483 0.574 0.9682711546">
+      <freejoint name="Yellow_station_q" />
+      <inertial mass="6.8" pos="0 0 0.16523" diaginertia="0.1380592667 0.1440568667 0.0980526" />
+      <geom name="Yellow_station_0" pos="0 0 0.204" type="box" size="0.15 0.1275 0.1985" euler="0 0 0" rgba="1 0.7960784314 0 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Yellow_station_1" pos="-0.112 -0.092 0.003" type="cylinder" size="0.014 0.003" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Yellow_station_2" pos="-0.112 0.092 0.003" type="cylinder" size="0.014 0.003" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Yellow_station_3" pos="0.112 -0.092 0.003" type="cylinder" size="0.014 0.003" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Yellow_station_4" pos="0.112 0.092 0.003" type="cylinder" size="0.014 0.003" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Glass_display" pos="2.016 0.534 0.9683211546">
+      <freejoint name="Glass_display_q" />
+      <inertial mass="22" pos="0 0 0.31201" diaginertia="1.394427833 1.432971833 0.703956" />
+      <geom name="Glass_display_0" pos="-0.179 -0.17 0.009" type="cylinder" size="0.021 0.009" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_1" pos="-0.211 -0.196 0.384" type="box" size="0.0145 0.016 0.307" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_2" pos="-0.179 0.17 0.009" type="cylinder" size="0.021 0.009" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_3" pos="-0.211 0.196 0.384" type="box" size="0.0145 0.016 0.307" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_4" pos="-0.213 0 0.417" type="box" size="0.0025 0.184 0.245" euler="0 0 0" rgba="0.6784313725 0.7568627451 0.8 0.2" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_5" pos="0.179 -0.17 0.009" type="cylinder" size="0.021 0.009" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_6" pos="0.211 -0.196 0.384" type="box" size="0.0145 0.016 0.307" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_7" pos="0.179 0.17 0.009" type="cylinder" size="0.021 0.009" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_8" pos="0.211 0.196 0.384" type="box" size="0.0145 0.016 0.307" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_9" pos="0.213 0 0.417" type="box" size="0.0025 0.184 0.245" euler="0 0 0" rgba="0.6784313725 0.7568627451 0.8 0.2" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_10" pos="0 0 0.094" type="box" size="0.225 0.2125 0.0775" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_11" pos="0 0.02 0.701" type="box" size="0.2235 0.1985 0.053" euler="0 0 0" rgba="0.1411764706 0.1607843137 0.2039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_12" pos="0 -0.188 0.695" type="box" size="0.224 0.027 0.051" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_13" pos="0 0.204 0.412" type="box" size="0.185 0.003 0.242" euler="0 0 0" rgba="0.6784313725 0.7568627451 0.8 0.2" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_14" pos="0 0 0.293" type="box" size="0.1985 0.17 0.0035" euler="0 0 0" rgba="0.8588235294 0.8745098039 0.8862745098 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_15" pos="0 0 0.456" type="box" size="0.1985 0.17 0.0035" euler="0 0 0" rgba="0.8588235294 0.8745098039 0.8862745098 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+      <geom name="Glass_display_16" pos="0 -0.214 0.416" type="box" size="0.188 0.004 0.226" euler="0 0 0" rgba="0.6784313725 0.7568627451 0.8 0.2" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Tent_1" pos="-1.558 0.703 0.9683211546">
+      <freejoint name="Tent_1_q" />
+      <inertial mass="0.033" pos="0 0 0.03977" diaginertia="3.97375e-05 0.00014947075 0.00013745875" />
+      <geom name="Tent_1_0" pos="0 0 0.049" type="box" size="0.1025 0.0335 0.049" euler="0 0 0" rgba="0.9098039216 0.8901960784 0.862745098 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Tent_2" pos="-0.414 0.703 0.9683211546">
+      <freejoint name="Tent_2_q" />
+      <inertial mass="0.033" pos="0 0 0.03977" diaginertia="3.97375e-05 0.00014947075 0.00013745875" />
+      <geom name="Tent_2_0" pos="0 0 0.049" type="box" size="0.1025 0.0335 0.049" euler="0 0 0" rgba="0.9098039216 0.8901960784 0.862745098 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Orchid_west" pos="-3.039 0.452 0.9682711546">
+      <freejoint name="Orchid_west_q" />
+      <inertial mass="4.6" pos="0 0 0.30873" diaginertia="0.2768605833 0.2768605833 0.1190142667" />
+      <geom name="Orchid_west_0" pos="0 0 0.107" type="cylinder" size="0.18518 0.107" euler="0 0 0" rgba="0.9568627451 0.9450980392 0.9215686275 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Orchid_center" pos="-0.748 0.535 0.9682711546">
+      <freejoint name="Orchid_center_q" />
+      <inertial mass="3.45" pos="0 0 0.22796" diaginertia="0.11868575 0.11868575 0.0596183" />
+      <geom name="Orchid_center_0" pos="0 0 0.1185" type="cylinder" size="0.15134 0.1185" euler="0 0 0" rgba="0.9568627451 0.9450980392 0.9215686275 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Fern_west" pos="-2.323 0.527 0.9682711546">
+      <freejoint name="Fern_west_q" />
+      <inertial mass="1.12" pos="0 0 0.08364" diaginertia="0.00690816 0.007253493333 0.006393333333" />
+      <geom name="Fern_west_0" pos="0 0 0.1" type="cylinder" size="0.081 0.1" euler="0 0 0" rgba="0.9568627451 0.9450980392 0.9215686275 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+    <body name="Fern_east" pos="0.338 0.475 0.9682711546">
+      <freejoint name="Fern_east_q" />
+      <inertial mass="1.12" pos="0 0 0.08364" diaginertia="0.00690816 0.007253493333 0.006393333333" />
+      <geom name="Fern_east_0" pos="0 0 0.1" type="cylinder" size="0.081 0.1" euler="0 0 0" rgba="0.9568627451 0.9450980392 0.9215686275 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="0" />
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="Low_01_act" joint="Low_01_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_02_act" joint="Low_02_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_03_act" joint="Low_03_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_04_act" joint="Low_04_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_05_act" joint="Low_05_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_06_act" joint="Low_06_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_07_act" joint="Low_07_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_08_act" joint="Low_08_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_09_act" joint="Low_09_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_10_act" joint="Low_10_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_11_act" joint="Low_11_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_12_act" joint="Low_12_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_01_act" joint="High_01_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_02_act" joint="High_02_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_03_act" joint="High_03_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_04_act" joint="High_04_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_05_act" joint="High_05_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_06_act" joint="High_06_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_07_act" joint="High_07_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_08_act" joint="High_08_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_09_act" joint="High_09_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_10_act" joint="High_10_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_11_act" joint="High_11_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_12_act" joint="High_12_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+  </actuator>
+</mujoco>

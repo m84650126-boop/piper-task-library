@@ -1,0 +1,63 @@
+<mujoco model="Orchid_west">
+  <compiler angle="radian" autolimits="true" inertiafromgeom="auto" />
+  <option timestep="0.0020833333333333333" integrator="implicitfast" gravity="0 0 -9.81" iterations="80" cone="elliptic" />
+  <asset>
+    <material name="ivory" rgba="0.9098039216 0.8901960784 0.862745098 1" specular="0.16" shininess="0.5600000023841858" />
+    <material name="black" rgba="0.0431372549 0.06666666667 0.09411764706 1" specular="0.16" shininess="0.42000001668930054" />
+    <material name="bone" rgba="0.9568627451 0.9450980392 0.9215686275 1" specular="0.16" shininess="0.7249999940395355" />
+    <material name="bud" rgba="0.768627451 0.4823529412 0.7019607843 1" specular="0.16" shininess="0.5699999928474426" />
+    <material name="chip" rgba="0.4039215686 0.262745098 0.1921568627 1" specular="0.16" shininess="0.1899999976158142" />
+    <material name="heart" rgba="1 0.6901960784 0.1529411765 1" specular="0.16" shininess="0.48000001907348633" />
+    <texture type="2d" file="../mesh/leaf0.png" name="tex_leaf0" />
+    <material name="leaf0" rgba="1 1 1 1" specular="0.16" shininess="0.6100000143051147" texture="tex_leaf0" />
+    <material name="lip" rgba="0.5803921569 0.07843137255 0.2784313725 1" specular="0.16" shininess="0.5900000035762787" />
+    <texture type="2d" file="../mesh/petal0.png" name="tex_petal0" />
+    <material name="petal0" rgba="1 1 1 1" specular="0.16" shininess="0.5200000107288361" texture="tex_petal0" />
+    <texture type="2d" file="../mesh/petal1.png" name="tex_petal1" />
+    <material name="petal1" rgba="1 1 1 1" specular="0.16" shininess="0.5200000107288361" texture="tex_petal1" />
+    <texture type="2d" file="../mesh/petal2.png" name="tex_petal2" />
+    <material name="petal2" rgba="1 1 1 1" specular="0.16" shininess="0.5200000107288361" texture="tex_petal2" />
+    <texture type="2d" file="../mesh/petal3.png" name="tex_petal3" />
+    <material name="petal3" rgba="1 1 1 1" specular="0.16" shininess="0.5200000107288361" texture="tex_petal3" />
+    <material name="soil" rgba="0.1960784314 0.1450980392 0.08235294118 1" specular="0.16" shininess="0.050000011920928955" />
+    <material name="stalk" rgba="0.262745098 0.1960784314 0.1725490196 1" specular="0.16" shininess="0.42000001668930054" />
+    <material name="stem" rgba="0.1647058824 0.2039215686 0.07450980392 1" specular="0.16" shininess="0.3799999952316284" />
+    <mesh name="Orchid_west__bone" file="../mesh/Orchid_west__bone.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__black" file="../mesh/Orchid_west__black.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__bud" file="../mesh/Orchid_west__bud.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__chip" file="../mesh/Orchid_west__chip.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__heart" file="../mesh/Orchid_west__heart.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__leaf0" file="../mesh/Orchid_west__leaf0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__lip" file="../mesh/Orchid_west__lip.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__petal0" file="../mesh/Orchid_west__petal0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__petal1" file="../mesh/Orchid_west__petal1.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__petal2" file="../mesh/Orchid_west__petal2.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__petal3" file="../mesh/Orchid_west__petal3.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__soil" file="../mesh/Orchid_west__soil.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__stalk" file="../mesh/Orchid_west__stalk.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__stem" file="../mesh/Orchid_west__stem.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__ivory" file="../mesh/Orchid_west__ivory.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+  </asset>
+  <worldbody>
+    <body name="Orchid_west" pos="0 0 0">
+      <freejoint name="Orchid_west_q" />
+      <inertial mass="4.6" pos="0 0 0.30873" diaginertia="0.2768605833 0.2768605833 0.1190142667" />
+      <geom name="Orchid_west_0" pos="0 0 0.107" type="cylinder" size="0.18518 0.107" euler="0 0 0" rgba="0.9568627451 0.9450980392 0.9215686275 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Orchid_west__bone" type="mesh" mesh="Orchid_west__bone" material="bone" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__black" type="mesh" mesh="Orchid_west__black" material="black" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__bud" type="mesh" mesh="Orchid_west__bud" material="bud" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__chip" type="mesh" mesh="Orchid_west__chip" material="chip" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__heart" type="mesh" mesh="Orchid_west__heart" material="heart" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__leaf0" type="mesh" mesh="Orchid_west__leaf0" material="leaf0" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__lip" type="mesh" mesh="Orchid_west__lip" material="lip" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__petal0" type="mesh" mesh="Orchid_west__petal0" material="petal0" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__petal1" type="mesh" mesh="Orchid_west__petal1" material="petal1" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__petal2" type="mesh" mesh="Orchid_west__petal2" material="petal2" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__petal3" type="mesh" mesh="Orchid_west__petal3" material="petal3" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__soil" type="mesh" mesh="Orchid_west__soil" material="soil" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__stalk" type="mesh" mesh="Orchid_west__stalk" material="stalk" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__stem" type="mesh" mesh="Orchid_west__stem" material="stem" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__ivory" type="mesh" mesh="Orchid_west__ivory" material="ivory" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+  </worldbody>
+</mujoco>

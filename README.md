@@ -1,3 +1,13 @@
+# 木饰面陈列区 · 交互仿真环境
+
+[进入场景与运行说明](scenes/alcove/README.md) · [32 个独立资产](scenes/alcove/assets/README.md) · [查看柜门开启状态](scenes/alcove/opened.png)
+
+![陈列区三维渲染](scenes/alcove/photo2.png)
+
+本分支新增独立的 Blender、GLB 和 MuJoCo 环境。下载后打开 `scenes/alcove/index.html` 浏览场景与物理回放。实时交互及测试见场景说明。以下保留原任务库文档。
+
+---
+
 # PiPER-L 共享任务库
 
 为 PiPER 本地采集工作台共享**任务代码、场景配置和模型资产**。每个人在自己的电脑上运行仿真，明确选择任务版本；仓库更新不会静默替换正在使用的任务。

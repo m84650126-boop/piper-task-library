@@ -1,0 +1,732 @@
+<mujoco model="Counter gallery">
+  <compiler angle="radian" autolimits="true" inertiafromgeom="auto" />
+  <option timestep="0.0020833333333333333" integrator="implicitfast" gravity="0 0 -9.81" iterations="80" cone="elliptic" />
+  <visual>
+    <global azimuth="90" elevation="-6" offwidth="1440" offheight="1080" />
+    <map znear=".001" zfar="30" />
+    <headlight ambient=".39 .39 .4" diffuse=".35 .35 .36" specular=".11 .11 .11" />
+  </visual>
+  <statistic center="0 0 1.54" extent="5.1" />
+  <worldbody>
+    <light pos="-1 -2 3.2" dir="0 1 -1" directional="true" diffuse=".46 .45 .44" castshadow="false" />
+    <light pos="2.3 -1 2.6" dir="-.2 .75 -.95" diffuse=".32 .36 .41" castshadow="false" />
+    <camera name="Photo_1" pos="-0.3791436655 -3.220402479 1.722663149" xyaxes="0.999632724 0.02581598782 0.008243292712 -0.008837554624 0.02299028388 0.9996966262" fovy="75.1444954194097" />
+    <camera name="Photo_2" pos="0.08286453618 -3.820576747 1.762411878" xyaxes="0.9999330721 0.007738617058 -0.008600299735 0.008796133555 -0.02563830044 0.9996325853" fovy="75.8285448109167" />
+    <body name="Envelope" pos="0 0 0">
+      <geom name="Envelope_0" pos="0 -3.75 -0.025" type="box" size="4.42 4.9 0.025" euler="0 0 0" rgba="0.662745098 0.6588235294 0.6666666667 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Envelope_1" pos="0 0.09191591737 0.05839968233" type="box" size="3.359987068 0.09 0.05839968233" euler="0 0 0" rgba="0.4901960784 0.5058823529 0.5215686275 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Envelope_2" pos="-3.574987068 0.39 1.59" type="box" size="0.207 0.404 1.575" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Envelope_3" pos="-3.371987068 0.396 1.59" type="box" size="0.012 0.4245 1.59" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Envelope_4" pos="3.574987068 0.39 1.59" type="box" size="0.207 0.404 1.575" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Envelope_5" pos="3.371987068 0.396 1.59" type="box" size="0.012 0.4245 1.59" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Envelope_6" pos="3.809987068 0.066 1.6" type="box" size="0.047 0.046 1.6" euler="0 0 0" rgba="0.07058823529 0.09411764706 0.1254901961 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Envelope_7" pos="3.794987068 -0.38 1.55" type="box" size="0.0355 0.046 1.6" euler="0 0 0" rgba="0.07058823529 0.09411764706 0.1254901961 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Envelope__chrome" type="mesh" mesh="Envelope__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Envelope__window" type="mesh" mesh="Envelope__window" material="window" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Envelope__stone" type="mesh" mesh="Envelope__stone" material="stone" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Envelope__oak2" type="mesh" mesh="Envelope__oak2" material="oak2" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Envelope__oak1" type="mesh" mesh="Envelope__oak1" material="oak1" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Envelope__oak0" type="mesh" mesh="Envelope__oak0" material="oak0" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Envelope__wall" type="mesh" mesh="Envelope__wall" material="wall" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Envelope__track" type="mesh" mesh="Envelope__track" material="track" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Envelope__brass" type="mesh" mesh="Envelope__brass" material="brass" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Envelope__bevel" type="mesh" mesh="Envelope__bevel" material="bevel" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Counter_run" pos="0 0 0">
+      <geom name="Counter_run_0" pos="0 0.8481350618 1.6" type="box" size="3.359987068 0.025 1.585" euler="0 0 0" rgba="0.1294117647 0.09803921569 0.07450980392 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_1" pos="-2.799989223 0.8191350618 1.456459913" type="box" size="0.5592978446 0.01 0.508338758" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_2" pos="-1.679993534 0.8191350618 1.456459913" type="box" size="0.5592978446 0.01 0.508338758" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_3" pos="-0.5599978446 0.8191350618 1.456459913" type="box" size="0.5592978446 0.01 0.508338758" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_4" pos="0.5599978446 0.8191350618 1.456459913" type="box" size="0.5592978446 0.01 0.508338758" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_5" pos="1.679993534 0.8191350618 1.456459913" type="box" size="0.5592978446 0.01 0.508338758" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_6" pos="2.799989223 0.8191350618 1.456459913" type="box" size="0.5592978446 0.01 0.508338758" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_7" pos="0 0.3920675309 0.9521211546" type="box" size="3.359987068 0.4170675309 0.016" euler="0 0 0" rgba="0.9254901961 0.9333333333 0.9294117647 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_8" pos="-1.679993534 0.119 3.135030619" type="box" size="1.678493534 0.115 0.2149693812" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_9" pos="1.679993534 0.119 3.135030619" type="box" size="1.678493534 0.115 0.2149693812" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_10" pos="0 0.8051350618 0.5179602596" type="box" size="3.359987068 0.009 0.401160895" euler="0 0 0" rgba="0.7254901961 0.5803921569 0.4431372549 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_11" pos="0 0.4205675309 0.1257993647" type="box" size="3.359987068 0.3885675309 0.009" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_12" pos="0 0.4205675309 0.5179602596" type="box" size="3.359987068 0.3885675309 0.009" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_13" pos="0 0.4205675309 0.9091211546" type="box" size="3.359987068 0.3885675309 0.009" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_14" pos="-3.359987068 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_15" pos="-2.799989223 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_16" pos="-2.239991378 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_17" pos="-1.679993534 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_18" pos="-1.119995689 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_19" pos="-0.5599978446 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_20" pos="0 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_21" pos="0.5599978446 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_22" pos="1.119995689 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_23" pos="1.679993534 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_24" pos="2.239991378 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_25" pos="2.799989223 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Counter_run_26" pos="3.359987068 0.4205675309 0.5179602596" type="box" size="0.009 0.3885675309 0.401160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Counter_run__gasket" type="mesh" mesh="Counter_run__gasket" material="gasket" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Counter_run__bevel" type="mesh" mesh="Counter_run__bevel" material="bevel" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Counter_run__oak1" type="mesh" mesh="Counter_run__oak1" material="oak1" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Counter_run__oak2" type="mesh" mesh="Counter_run__oak2" material="oak2" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Counter_run__chrome" type="mesh" mesh="Counter_run__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Counter_run__silver" type="mesh" mesh="Counter_run__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Counter_run__interior" type="mesh" mesh="Counter_run__interior" material="interior" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Counter_run__oak3" type="mesh" mesh="Counter_run__oak3" material="oak3" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Counter_run__oak4" type="mesh" mesh="Counter_run__oak4" material="oak4" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Counter_run__oak5" type="mesh" mesh="Counter_run__oak5" material="oak5" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Counter_run__oak0" type="mesh" mesh="Counter_run__oak0" material="oak0" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Counter_run__quartz" type="mesh" mesh="Counter_run__quartz" material="quartz" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Low_01" pos="-3.355987068 0 0.5179602596">
+      <joint name="Low_01_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_01_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Low_01__chrome" type="mesh" mesh="Low_01__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_01__silver" type="mesh" mesh="Low_01__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_01__oak0" type="mesh" mesh="Low_01__oak0" material="oak0" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Low_02" pos="-2.243991378 0 0.5179602596">
+      <joint name="Low_02_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="-0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_02_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Low_02__chrome" type="mesh" mesh="Low_02__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_02__silver" type="mesh" mesh="Low_02__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_02__oak3" type="mesh" mesh="Low_02__oak3" material="oak3" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Low_03" pos="-2.235991378 0 0.5179602596">
+      <joint name="Low_03_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_03_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Low_03__chrome" type="mesh" mesh="Low_03__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_03__silver" type="mesh" mesh="Low_03__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_03__oak1" type="mesh" mesh="Low_03__oak1" material="oak1" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Low_04" pos="-1.123995689 0 0.5179602596">
+      <joint name="Low_04_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="-0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_04_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Low_04__chrome" type="mesh" mesh="Low_04__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_04__silver" type="mesh" mesh="Low_04__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_04__oak4" type="mesh" mesh="Low_04__oak4" material="oak4" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Low_05" pos="-1.115995689 0 0.5179602596">
+      <joint name="Low_05_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_05_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Low_05__chrome" type="mesh" mesh="Low_05__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_05__silver" type="mesh" mesh="Low_05__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_05__oak2" type="mesh" mesh="Low_05__oak2" material="oak2" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Low_06" pos="-0.004 0 0.5179602596">
+      <joint name="Low_06_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="-0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_06_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Low_06__chrome" type="mesh" mesh="Low_06__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_06__silver" type="mesh" mesh="Low_06__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_06__oak5" type="mesh" mesh="Low_06__oak5" material="oak5" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Low_07" pos="0.004 0 0.5179602596">
+      <joint name="Low_07_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_07_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Low_07__chrome" type="mesh" mesh="Low_07__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_07__silver" type="mesh" mesh="Low_07__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_07__oak3" type="mesh" mesh="Low_07__oak3" material="oak3" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Low_08" pos="1.115995689 0 0.5179602596">
+      <joint name="Low_08_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="-0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_08_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Low_08__chrome" type="mesh" mesh="Low_08__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_08__silver" type="mesh" mesh="Low_08__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_08__oak0" type="mesh" mesh="Low_08__oak0" material="oak0" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Low_09" pos="1.123995689 0 0.5179602596">
+      <joint name="Low_09_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_09_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Low_09__chrome" type="mesh" mesh="Low_09__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_09__silver" type="mesh" mesh="Low_09__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_09__oak4" type="mesh" mesh="Low_09__oak4" material="oak4" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Low_10" pos="2.235991378 0 0.5179602596">
+      <joint name="Low_10_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="-0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_10_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Low_10__chrome" type="mesh" mesh="Low_10__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_10__silver" type="mesh" mesh="Low_10__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_10__oak1" type="mesh" mesh="Low_10__oak1" material="oak1" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Low_11" pos="2.243991378 0 0.5179602596">
+      <joint name="Low_11_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_11_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Low_11__chrome" type="mesh" mesh="Low_11__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_11__silver" type="mesh" mesh="Low_11__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_11__oak5" type="mesh" mesh="Low_11__oak5" material="oak5" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Low_12" pos="3.355987068 0 0.5179602596">
+      <joint name="Low_12_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="6.55" pos="-0.2759989223 0.0105 0" diaginertia="0.3463691271 0.5142574212 0.1683697191" />
+      <geom name="Low_12_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.398160895" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Low_12__chrome" type="mesh" mesh="Low_12__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_12__silver" type="mesh" mesh="Low_12__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Low_12__oak2" type="mesh" mesh="Low_12__oak2" material="oak2" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Lower_rails" pos="0 0 0">
+      <geom name="Lower_rails_0" pos="0 0.8051350618 2.432429954" type="box" size="3.359987068 0.009 0.4876312835" euler="0 0 0" rgba="0.7254901961 0.5803921569 0.4431372549 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_1" pos="0 0.4183445133 1.953798671" type="box" size="3.359987068 0.3907905485 0.009" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_2" pos="0 0.4183445133 2.432429954" type="box" size="3.359987068 0.3907905485 0.009" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_3" pos="0 0.4183445133 2.910061238" type="box" size="3.359987068 0.3907905485 0.009" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_4" pos="-3.359987068 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_5" pos="-2.799989223 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_6" pos="-2.239991378 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_7" pos="-1.679993534 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_8" pos="-1.119995689 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_9" pos="-0.5599978446 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_10" pos="0 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_11" pos="0.5599978446 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_12" pos="1.119995689 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_13" pos="1.679993534 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_14" pos="2.239991378 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_15" pos="2.799989223 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Lower_rails_16" pos="3.359987068 0.4183445133 2.432429954" type="box" size="0.009 0.3907905485 0.4876312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Lower_rails__bevel" type="mesh" mesh="Lower_rails__bevel" material="bevel" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Lower_rails__interior" type="mesh" mesh="Lower_rails__interior" material="interior" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Lower_rails__oak2" type="mesh" mesh="Lower_rails__oak2" material="oak2" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Lower_rails__oak3" type="mesh" mesh="Lower_rails__oak3" material="oak3" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Lower_rails__oak4" type="mesh" mesh="Lower_rails__oak4" material="oak4" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Lower_rails__oak1" type="mesh" mesh="Lower_rails__oak1" material="oak1" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Lower_rails__oak5" type="mesh" mesh="Lower_rails__oak5" material="oak5" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Lower_rails__oak0" type="mesh" mesh="Lower_rails__oak0" material="oak0" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Lower_rails__chrome" type="mesh" mesh="Lower_rails__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Lower_rails__silver" type="mesh" mesh="Lower_rails__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="High_01" pos="-3.355987068 -0.004446035233 2.432429954">
+      <joint name="High_01_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_01_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_High_01__chrome" type="mesh" mesh="High_01__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_01__silver" type="mesh" mesh="High_01__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_01__oak1" type="mesh" mesh="High_01__oak1" material="oak1" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="High_02" pos="-2.243991378 -0.004446035233 2.432429954">
+      <joint name="High_02_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="-0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_02_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_High_02__chrome" type="mesh" mesh="High_02__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_02__silver" type="mesh" mesh="High_02__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_02__oak4" type="mesh" mesh="High_02__oak4" material="oak4" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="High_03" pos="-2.235991378 -0.004446035233 2.432429954">
+      <joint name="High_03_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_03_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_High_03__chrome" type="mesh" mesh="High_03__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_03__silver" type="mesh" mesh="High_03__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_03__oak2" type="mesh" mesh="High_03__oak2" material="oak2" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="High_04" pos="-1.123995689 -0.004446035233 2.432429954">
+      <joint name="High_04_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="-0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_04_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_High_04__chrome" type="mesh" mesh="High_04__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_04__silver" type="mesh" mesh="High_04__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_04__oak5" type="mesh" mesh="High_04__oak5" material="oak5" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="High_05" pos="-1.115995689 -0.004446035233 2.432429954">
+      <joint name="High_05_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_05_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_High_05__chrome" type="mesh" mesh="High_05__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_05__silver" type="mesh" mesh="High_05__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_05__oak3" type="mesh" mesh="High_05__oak3" material="oak3" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="High_06" pos="-0.004 -0.004446035233 2.432429954">
+      <joint name="High_06_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="-0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_06_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_High_06__chrome" type="mesh" mesh="High_06__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_06__silver" type="mesh" mesh="High_06__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_06__oak0" type="mesh" mesh="High_06__oak0" material="oak0" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="High_07" pos="0.004 -0.004446035233 2.432429954">
+      <joint name="High_07_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_07_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_High_07__chrome" type="mesh" mesh="High_07__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_07__silver" type="mesh" mesh="High_07__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_07__oak4" type="mesh" mesh="High_07__oak4" material="oak4" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="High_08" pos="1.115995689 -0.004446035233 2.432429954">
+      <joint name="High_08_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="-0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_08_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_High_08__chrome" type="mesh" mesh="High_08__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_08__silver" type="mesh" mesh="High_08__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_08__oak1" type="mesh" mesh="High_08__oak1" material="oak1" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="High_09" pos="1.123995689 -0.004446035233 2.432429954">
+      <joint name="High_09_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_09_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_High_09__chrome" type="mesh" mesh="High_09__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_09__silver" type="mesh" mesh="High_09__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_09__oak5" type="mesh" mesh="High_09__oak5" material="oak5" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="High_10" pos="2.235991378 -0.004446035233 2.432429954">
+      <joint name="High_10_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="-0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_10_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_High_10__chrome" type="mesh" mesh="High_10__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_10__silver" type="mesh" mesh="High_10__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_10__oak2" type="mesh" mesh="High_10__oak2" material="oak2" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="High_11" pos="2.243991378 -0.004446035233 2.432429954">
+      <joint name="High_11_q" type="hinge" axis="0 0 -1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_11_0" pos="0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_High_11__chrome" type="mesh" mesh="High_11__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_11__silver" type="mesh" mesh="High_11__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_11__oak0" type="mesh" mesh="High_11__oak0" material="oak0" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="High_12" pos="3.355987068 -0.004446035233 2.432429954">
+      <joint name="High_12_q" type="hinge" axis="0 0 1" range="0 1.500983157" damping="1.9" frictionloss=".045" armature=".003" />
+      <inertial mass="7.05" pos="-0.2759989223 0.0105 0" diaginertia="0.5521976678 0.7329018622 0.1812223694" />
+      <geom name="High_12_0" pos="-0.2759989223 0.0105 0" type="box" size="0.2774989223 0.0105 0.4846312835" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_High_12__chrome" type="mesh" mesh="High_12__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_12__silver" type="mesh" mesh="High_12__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_High_12__oak3" type="mesh" mesh="High_12__oak3" material="oak3" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Upper_rails" pos="0 0 0">
+      <geom name="V_Upper_rails__ivory" type="mesh" mesh="Upper_rails__ivory" material="ivory" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Upper_rails__black" type="mesh" mesh="Upper_rails__black" material="black" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Upper_rails__brass" type="mesh" mesh="Upper_rails__brass" material="brass" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Underlight" pos="0 0 0">
+      <geom name="V_Underlight__warmLED" type="mesh" mesh="Underlight__warmLED" material="warmLED" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Underlight__led" type="mesh" mesh="Underlight__led" material="led" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Underlight__chrome" type="mesh" mesh="Underlight__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Underlight__silver" type="mesh" mesh="Underlight__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Soffit" pos="0 0 0">
+      <geom name="Soffit_0" pos="0 -0.476 3.187" type="box" size="4.5 0.09 0.2385" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Soffit_1" pos="0 -0.476 2.946" type="box" size="4.47 0.09 0.009" euler="0 0 0" rgba="0.7490196078 0.568627451 0.4039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Soffit__oak4" type="mesh" mesh="Soffit__oak4" material="oak4" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Soffit__black" type="mesh" mesh="Soffit__black" material="black" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Soffit__track" type="mesh" mesh="Soffit__track" material="track" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Soffit__blueLED" type="mesh" mesh="Soffit__blueLED" material="blueLED" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Soffit__blueblack" type="mesh" mesh="Soffit__blueblack" material="blueblack" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Soffit__chrome" type="mesh" mesh="Soffit__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Soffit__oak0" type="mesh" mesh="Soffit__oak0" material="oak0" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Soffit__silver" type="mesh" mesh="Soffit__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Soffit__oak1" type="mesh" mesh="Soffit__oak1" material="oak1" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Soffit__oak2" type="mesh" mesh="Soffit__oak2" material="oak2" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Soffit__oak3" type="mesh" mesh="Soffit__oak3" material="oak3" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Soffit__oak5" type="mesh" mesh="Soffit__oak5" material="oak5" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Yellow_station" pos="1.483 0.574 0.9682711546">
+      <freejoint name="Yellow_station_q" />
+      <inertial mass="6.8" pos="0 0 0.16523" diaginertia="0.1380592667 0.1440568667 0.0980526" />
+      <geom name="Yellow_station_0" pos="0 0 0.204" type="box" size="0.15 0.1275 0.1985" euler="0 0 0" rgba="1 0.7960784314 0 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Yellow_station_1" pos="-0.112 -0.092 0.003" type="cylinder" size="0.014 0.003" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Yellow_station_2" pos="-0.112 0.092 0.003" type="cylinder" size="0.014 0.003" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Yellow_station_3" pos="0.112 -0.092 0.003" type="cylinder" size="0.014 0.003" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Yellow_station_4" pos="0.112 0.092 0.003" type="cylinder" size="0.014 0.003" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Yellow_station__honey" type="mesh" mesh="Yellow_station__honey" material="honey" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Yellow_station__lemon" type="mesh" mesh="Yellow_station__lemon" material="lemon" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Yellow_station__led" type="mesh" mesh="Yellow_station__led" material="led" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Yellow_station__brand" type="mesh" mesh="Yellow_station__brand" material="brand" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Yellow_station__black" type="mesh" mesh="Yellow_station__black" material="black" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Yellow_station__stroke" type="mesh" mesh="Yellow_station__stroke" material="stroke" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Yellow_station__bone" type="mesh" mesh="Yellow_station__bone" material="bone" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Glass_display" pos="2.016 0.534 0.9683211546">
+      <freejoint name="Glass_display_q" />
+      <inertial mass="22" pos="0 0 0.31201" diaginertia="1.394427833 1.432971833 0.703956" />
+      <geom name="Glass_display_0" pos="-0.179 -0.17 0.009" type="cylinder" size="0.021 0.009" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_1" pos="-0.211 -0.196 0.384" type="box" size="0.0145 0.016 0.307" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_2" pos="-0.179 0.17 0.009" type="cylinder" size="0.021 0.009" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_3" pos="-0.211 0.196 0.384" type="box" size="0.0145 0.016 0.307" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_4" pos="-0.213 0 0.417" type="box" size="0.0025 0.184 0.245" euler="0 0 0" rgba="0.6784313725 0.7568627451 0.8 0.2" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_5" pos="0.179 -0.17 0.009" type="cylinder" size="0.021 0.009" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_6" pos="0.211 -0.196 0.384" type="box" size="0.0145 0.016 0.307" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_7" pos="0.179 0.17 0.009" type="cylinder" size="0.021 0.009" euler="0 0 0" rgba="0.0431372549 0.06666666667 0.09411764706 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_8" pos="0.211 0.196 0.384" type="box" size="0.0145 0.016 0.307" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_9" pos="0.213 0 0.417" type="box" size="0.0025 0.184 0.245" euler="0 0 0" rgba="0.6784313725 0.7568627451 0.8 0.2" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_10" pos="0 0 0.094" type="box" size="0.225 0.2125 0.0775" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_11" pos="0 0.02 0.701" type="box" size="0.2235 0.1985 0.053" euler="0 0 0" rgba="0.1411764706 0.1607843137 0.2039215686 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_12" pos="0 -0.188 0.695" type="box" size="0.224 0.027 0.051" euler="0 0 0" rgba="0.05882352941 0.07843137255 0.1058823529 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_13" pos="0 0.204 0.412" type="box" size="0.185 0.003 0.242" euler="0 0 0" rgba="0.6784313725 0.7568627451 0.8 0.2" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_14" pos="0 0 0.293" type="box" size="0.1985 0.17 0.0035" euler="0 0 0" rgba="0.8588235294 0.8745098039 0.8862745098 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_15" pos="0 0 0.456" type="box" size="0.1985 0.17 0.0035" euler="0 0 0" rgba="0.8588235294 0.8745098039 0.8862745098 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="Glass_display_16" pos="0 -0.214 0.416" type="box" size="0.188 0.004 0.226" euler="0 0 0" rgba="0.6784313725 0.7568627451 0.8 0.2" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Glass_display__glass" type="mesh" mesh="Glass_display__glass" material="glass" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Glass_display__blacksteel" type="mesh" mesh="Glass_display__blacksteel" material="blacksteel" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Glass_display__blueblack" type="mesh" mesh="Glass_display__blueblack" material="blueblack" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Glass_display__silver" type="mesh" mesh="Glass_display__silver" material="silver" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Glass_display__track" type="mesh" mesh="Glass_display__track" material="track" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Glass_display__black" type="mesh" mesh="Glass_display__black" material="black" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Glass_display__chrome" type="mesh" mesh="Glass_display__chrome" material="chrome" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Tent_1" pos="-1.558 0.703 0.9683211546">
+      <freejoint name="Tent_1_q" />
+      <inertial mass="0.033" pos="0 0 0.03977" diaginertia="3.97375e-05 0.00014947075 0.00013745875" />
+      <geom name="Tent_1_0" pos="0 0 0.049" type="box" size="0.1025 0.0335 0.049" euler="0 0 0" rgba="0.9098039216 0.8901960784 0.862745098 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Tent_1__ivory" type="mesh" mesh="Tent_1__ivory" material="ivory" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Tent_1__card" type="mesh" mesh="Tent_1__card" material="card" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Tent_2" pos="-0.414 0.703 0.9683211546">
+      <freejoint name="Tent_2_q" />
+      <inertial mass="0.033" pos="0 0 0.03977" diaginertia="3.97375e-05 0.00014947075 0.00013745875" />
+      <geom name="Tent_2_0" pos="0 0 0.049" type="box" size="0.1025 0.0335 0.049" euler="0 0 0" rgba="0.9098039216 0.8901960784 0.862745098 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Tent_2__ivory" type="mesh" mesh="Tent_2__ivory" material="ivory" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Tent_2__card" type="mesh" mesh="Tent_2__card" material="card" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Orchid_west" pos="-3.039 0.452 0.9682711546">
+      <freejoint name="Orchid_west_q" />
+      <inertial mass="4.6" pos="0 0 0.30873" diaginertia="0.2768605833 0.2768605833 0.1190142667" />
+      <geom name="Orchid_west_0" pos="0 0 0.107" type="cylinder" size="0.18518 0.107" euler="0 0 0" rgba="0.9568627451 0.9450980392 0.9215686275 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Orchid_west__bone" type="mesh" mesh="Orchid_west__bone" material="bone" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__black" type="mesh" mesh="Orchid_west__black" material="black" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__bud" type="mesh" mesh="Orchid_west__bud" material="bud" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__chip" type="mesh" mesh="Orchid_west__chip" material="chip" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__heart" type="mesh" mesh="Orchid_west__heart" material="heart" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__leaf0" type="mesh" mesh="Orchid_west__leaf0" material="leaf0" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__lip" type="mesh" mesh="Orchid_west__lip" material="lip" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__petal0" type="mesh" mesh="Orchid_west__petal0" material="petal0" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__petal1" type="mesh" mesh="Orchid_west__petal1" material="petal1" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__petal2" type="mesh" mesh="Orchid_west__petal2" material="petal2" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__petal3" type="mesh" mesh="Orchid_west__petal3" material="petal3" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__soil" type="mesh" mesh="Orchid_west__soil" material="soil" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__stalk" type="mesh" mesh="Orchid_west__stalk" material="stalk" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__stem" type="mesh" mesh="Orchid_west__stem" material="stem" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_west__ivory" type="mesh" mesh="Orchid_west__ivory" material="ivory" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Orchid_center" pos="-0.748 0.535 0.9682711546">
+      <freejoint name="Orchid_center_q" />
+      <inertial mass="3.45" pos="0 0 0.22796" diaginertia="0.11868575 0.11868575 0.0596183" />
+      <geom name="Orchid_center_0" pos="0 0 0.1185" type="cylinder" size="0.15134 0.1185" euler="0 0 0" rgba="0.9568627451 0.9450980392 0.9215686275 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Orchid_center__bone" type="mesh" mesh="Orchid_center__bone" material="bone" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__bud" type="mesh" mesh="Orchid_center__bud" material="bud" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__chip" type="mesh" mesh="Orchid_center__chip" material="chip" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__heart" type="mesh" mesh="Orchid_center__heart" material="heart" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__leaf0" type="mesh" mesh="Orchid_center__leaf0" material="leaf0" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__lip" type="mesh" mesh="Orchid_center__lip" material="lip" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__petal0" type="mesh" mesh="Orchid_center__petal0" material="petal0" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__petal1" type="mesh" mesh="Orchid_center__petal1" material="petal1" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__petal2" type="mesh" mesh="Orchid_center__petal2" material="petal2" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__petal3" type="mesh" mesh="Orchid_center__petal3" material="petal3" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__soil" type="mesh" mesh="Orchid_center__soil" material="soil" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__stem" type="mesh" mesh="Orchid_center__stem" material="stem" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__tray" type="mesh" mesh="Orchid_center__tray" material="tray" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Fern_west" pos="-2.323 0.527 0.9682711546">
+      <freejoint name="Fern_west_q" />
+      <inertial mass="1.12" pos="0 0 0.08364" diaginertia="0.00690816 0.007253493333 0.006393333333" />
+      <geom name="Fern_west_0" pos="0 0 0.1" type="cylinder" size="0.081 0.1" euler="0 0 0" rgba="0.9568627451 0.9450980392 0.9215686275 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Fern_west__bone" type="mesh" mesh="Fern_west__bone" material="bone" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__frond0" type="mesh" mesh="Fern_west__frond0" material="frond0" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__frond1" type="mesh" mesh="Fern_west__frond1" material="frond1" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__frond2" type="mesh" mesh="Fern_west__frond2" material="frond2" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__frond3" type="mesh" mesh="Fern_west__frond3" material="frond3" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__frond4" type="mesh" mesh="Fern_west__frond4" material="frond4" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__frond5" type="mesh" mesh="Fern_west__frond5" material="frond5" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__stem" type="mesh" mesh="Fern_west__stem" material="stem" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_west__soil" type="mesh" mesh="Fern_west__soil" material="soil" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <body name="Fern_east" pos="0.338 0.475 0.9682711546">
+      <freejoint name="Fern_east_q" />
+      <inertial mass="1.12" pos="0 0 0.08364" diaginertia="0.00690816 0.007253493333 0.006393333333" />
+      <geom name="Fern_east_0" pos="0 0 0.1" type="cylinder" size="0.081 0.1" euler="0 0 0" rgba="0.9568627451 0.9450980392 0.9215686275 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Fern_east__bone" type="mesh" mesh="Fern_east__bone" material="bone" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_east__frond0" type="mesh" mesh="Fern_east__frond0" material="frond0" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_east__frond1" type="mesh" mesh="Fern_east__frond1" material="frond1" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_east__frond2" type="mesh" mesh="Fern_east__frond2" material="frond2" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_east__frond3" type="mesh" mesh="Fern_east__frond3" material="frond3" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_east__frond4" type="mesh" mesh="Fern_east__frond4" material="frond4" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_east__frond5" type="mesh" mesh="Fern_east__frond5" material="frond5" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_east__stem" type="mesh" mesh="Fern_east__stem" material="stem" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Fern_east__soil" type="mesh" mesh="Fern_east__soil" material="soil" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+    <light pos="-2.5 0.39 1.9" diffuse=".53 .46 .36" specular=".13 .12 .11" attenuation=".85 .4 .9" cutoff="77" castshadow="false" />
+    <light pos="-0.8 0.39 1.9" diffuse=".53 .46 .36" specular=".13 .12 .11" attenuation=".85 .4 .9" cutoff="77" castshadow="false" />
+    <light pos="0.8 0.39 1.9" diffuse=".53 .46 .36" specular=".13 .12 .11" attenuation=".85 .4 .9" cutoff="77" castshadow="false" />
+    <light pos="2.5 0.39 1.9" diffuse=".53 .46 .36" specular=".13 .12 .11" attenuation=".85 .4 .9" cutoff="77" castshadow="false" />
+  </worldbody>
+  <actuator>
+    <position name="Low_01_act" joint="Low_01_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_02_act" joint="Low_02_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_03_act" joint="Low_03_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_04_act" joint="Low_04_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_05_act" joint="Low_05_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_06_act" joint="Low_06_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_07_act" joint="Low_07_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_08_act" joint="Low_08_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_09_act" joint="Low_09_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_10_act" joint="Low_10_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_11_act" joint="Low_11_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="Low_12_act" joint="Low_12_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_01_act" joint="High_01_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_02_act" joint="High_02_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_03_act" joint="High_03_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_04_act" joint="High_04_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_05_act" joint="High_05_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_06_act" joint="High_06_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_07_act" joint="High_07_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_08_act" joint="High_08_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_09_act" joint="High_09_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_10_act" joint="High_10_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_11_act" joint="High_11_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+    <position name="High_12_act" joint="High_12_q" kp="59" kv="11" ctrlrange="0 1.500983157" forcerange="-12 12" />
+  </actuator>
+  <asset>
+    <material name="chrome" rgba="0.6470588235 0.6156862745 0.5725490196 1" specular="0.46" shininess="0.6899999976158142" />
+    <material name="window" rgba="0.6705882353 0.7764705882 0.7921568627 1" specular="0.16" shininess="0.6599999964237213" />
+    <texture type="2d" file="mesh/stone.png" name="tex_stone" />
+    <material name="stone" rgba="1 1 1 1" specular="0.16" shininess="0.675000011920929" texture="tex_stone" />
+    <texture type="2d" file="mesh/oak2.png" name="tex_oak2" />
+    <material name="oak2" rgba="1 1 1 1" specular="0.16" shininess="0.4750000238418579" texture="tex_oak2" />
+    <texture type="2d" file="mesh/oak1.png" name="tex_oak1" />
+    <material name="oak1" rgba="1 1 1 1" specular="0.16" shininess="0.4750000238418579" texture="tex_oak1" />
+    <texture type="2d" file="mesh/oak0.png" name="tex_oak0" />
+    <material name="oak0" rgba="1 1 1 1" specular="0.16" shininess="0.4750000238418579" texture="tex_oak0" />
+    <material name="wall" rgba="0.8509803922 0.8392156863 0.8039215686 1" specular="0.16" shininess="0.3100000023841858" />
+    <material name="track" rgba="0.07058823529 0.09411764706 0.1254901961 1" specular="0.46" shininess="0.5099999904632568" />
+    <material name="brass" rgba="0.4901960784 0.5058823529 0.5215686275 1" specular="0.46" shininess="0.5900000035762787" />
+    <material name="bevel" rgba="0.6666666667 0.4549019608 0.2941176471 1" specular="0.16" shininess="0.5300000011920929" />
+    <material name="gasket" rgba="0.1294117647 0.09803921569 0.07450980392 1" specular="0.16" shininess="0.24000000953674316" />
+    <material name="silver" rgba="0.8588235294 0.8745098039 0.8862745098 1" specular="0.46" shininess="0.7800000011920929" />
+    <material name="interior" rgba="0.7254901961 0.5803921569 0.4431372549 1" specular="0.16" shininess="0.38999998569488525" />
+    <texture type="2d" file="mesh/oak3.png" name="tex_oak3" />
+    <material name="oak3" rgba="1 1 1 1" specular="0.16" shininess="0.4750000238418579" texture="tex_oak3" />
+    <texture type="2d" file="mesh/oak4.png" name="tex_oak4" />
+    <material name="oak4" rgba="1 1 1 1" specular="0.16" shininess="0.4750000238418579" texture="tex_oak4" />
+    <texture type="2d" file="mesh/oak5.png" name="tex_oak5" />
+    <material name="oak5" rgba="1 1 1 1" specular="0.16" shininess="0.4750000238418579" texture="tex_oak5" />
+    <material name="quartz" rgba="0.9254901961 0.9333333333 0.9294117647 1" specular="0.16" shininess="0.8149999976158142" />
+    <material name="ivory" rgba="0.9098039216 0.8901960784 0.862745098 1" specular="0.16" shininess="0.5600000023841858" />
+    <material name="black" rgba="0.0431372549 0.06666666667 0.09411764706 1" specular="0.16" shininess="0.42000001668930054" />
+    <material name="warmLED" rgba="1 0.8196078431 0.5568627451 1" specular="0.16" shininess="0.8499999940395355" emission="1.0" />
+    <material name="led" rgba="1 0.9921568627 0.9803921569 1" specular="0.16" shininess="0.8299999982118607" emission="1.0" />
+    <material name="blueLED" rgba="0.8392156863 0.9333333333 1 1" specular="0.16" shininess="0.880000002682209" emission="1.0" />
+    <material name="blueblack" rgba="0.1411764706 0.1607843137 0.2039215686 1" specular="0.46" shininess="0.8449999988079071" />
+    <material name="honey" rgba="0.6784313725 0.462745098 0.03137254902 1" specular="0.16" shininess="0.6899999976158142" />
+    <material name="lemon" rgba="1 0.7960784314 0 1" specular="0.16" shininess="0.6520000100135803" />
+    <texture type="2d" file="mesh/brand.png" name="tex_brand" />
+    <material name="brand" rgba="1 1 1 1" specular="0.16" shininess="0.6800000071525574" texture="tex_brand" />
+    <material name="stroke" rgba="0.9294117647 0.6705882353 0.01960784314 1" specular="0.16" shininess="0.6599999964237213" />
+    <material name="bone" rgba="0.9568627451 0.9450980392 0.9215686275 1" specular="0.16" shininess="0.7249999940395355" />
+    <material name="glass" rgba="0.6784313725 0.7568627451 0.8 0.2" specular="0.16" shininess="0.9510000012814999" />
+    <material name="blacksteel" rgba="0.05882352941 0.07843137255 0.1058823529 1" specular="0.46" shininess="0.8100000023841858" />
+    <texture type="2d" file="mesh/card.png" name="tex_card" />
+    <material name="card" rgba="1 1 1 1" specular="0.16" shininess="0.42000001668930054" texture="tex_card" />
+    <material name="bud" rgba="0.768627451 0.4823529412 0.7019607843 1" specular="0.16" shininess="0.5699999928474426" />
+    <material name="chip" rgba="0.4039215686 0.262745098 0.1921568627 1" specular="0.16" shininess="0.1899999976158142" />
+    <material name="heart" rgba="1 0.6901960784 0.1529411765 1" specular="0.16" shininess="0.48000001907348633" />
+    <texture type="2d" file="mesh/leaf0.png" name="tex_leaf0" />
+    <material name="leaf0" rgba="1 1 1 1" specular="0.16" shininess="0.6100000143051147" texture="tex_leaf0" />
+    <material name="lip" rgba="0.5803921569 0.07843137255 0.2784313725 1" specular="0.16" shininess="0.5900000035762787" />
+    <texture type="2d" file="mesh/petal0.png" name="tex_petal0" />
+    <material name="petal0" rgba="1 1 1 1" specular="0.16" shininess="0.5200000107288361" texture="tex_petal0" />
+    <texture type="2d" file="mesh/petal1.png" name="tex_petal1" />
+    <material name="petal1" rgba="1 1 1 1" specular="0.16" shininess="0.5200000107288361" texture="tex_petal1" />
+    <texture type="2d" file="mesh/petal2.png" name="tex_petal2" />
+    <material name="petal2" rgba="1 1 1 1" specular="0.16" shininess="0.5200000107288361" texture="tex_petal2" />
+    <texture type="2d" file="mesh/petal3.png" name="tex_petal3" />
+    <material name="petal3" rgba="1 1 1 1" specular="0.16" shininess="0.5200000107288361" texture="tex_petal3" />
+    <material name="soil" rgba="0.1960784314 0.1450980392 0.08235294118 1" specular="0.16" shininess="0.050000011920928955" />
+    <material name="stalk" rgba="0.262745098 0.1960784314 0.1725490196 1" specular="0.16" shininess="0.42000001668930054" />
+    <material name="stem" rgba="0.1647058824 0.2039215686 0.07450980392 1" specular="0.16" shininess="0.3799999952316284" />
+    <material name="tray" rgba="0.5333333333 0.2431372549 0.1764705882 1" specular="0.16" shininess="0.5200000107288361" />
+    <material name="frond0" rgba="0.1607843137 0.337254902 0.1254901961 1" specular="0.16" shininess="0.4599999785423279" />
+    <material name="frond1" rgba="0.262745098 0.4470588235 0.1764705882 1" specular="0.16" shininess="0.4599999785423279" />
+    <material name="frond2" rgba="0.2784313725 0.4941176471 0.1960784314 1" specular="0.16" shininess="0.4599999785423279" />
+    <material name="frond3" rgba="0.3960784314 0.5411764706 0.2274509804 1" specular="0.16" shininess="0.4599999785423279" />
+    <material name="frond4" rgba="0.4039215686 0.5803921569 0.2745098039 1" specular="0.16" shininess="0.4599999785423279" />
+    <material name="frond5" rgba="0.1529411765 0.337254902 0.1529411765 1" specular="0.16" shininess="0.4599999785423279" />
+    <mesh name="Envelope__chrome" file="mesh/Envelope__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Envelope__window" file="mesh/Envelope__window.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Envelope__stone" file="mesh/Envelope__stone.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Envelope__oak2" file="mesh/Envelope__oak2.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Envelope__oak1" file="mesh/Envelope__oak1.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Envelope__oak0" file="mesh/Envelope__oak0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Envelope__wall" file="mesh/Envelope__wall.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Envelope__track" file="mesh/Envelope__track.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Envelope__brass" file="mesh/Envelope__brass.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Envelope__bevel" file="mesh/Envelope__bevel.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Counter_run__gasket" file="mesh/Counter_run__gasket.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Counter_run__bevel" file="mesh/Counter_run__bevel.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Counter_run__oak1" file="mesh/Counter_run__oak1.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Counter_run__oak2" file="mesh/Counter_run__oak2.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Counter_run__chrome" file="mesh/Counter_run__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Counter_run__silver" file="mesh/Counter_run__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Counter_run__interior" file="mesh/Counter_run__interior.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Counter_run__oak3" file="mesh/Counter_run__oak3.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Counter_run__oak4" file="mesh/Counter_run__oak4.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Counter_run__oak5" file="mesh/Counter_run__oak5.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Counter_run__oak0" file="mesh/Counter_run__oak0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Counter_run__quartz" file="mesh/Counter_run__quartz.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Lower_rails__bevel" file="mesh/Lower_rails__bevel.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Lower_rails__interior" file="mesh/Lower_rails__interior.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Lower_rails__oak2" file="mesh/Lower_rails__oak2.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Lower_rails__oak3" file="mesh/Lower_rails__oak3.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Lower_rails__oak4" file="mesh/Lower_rails__oak4.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Lower_rails__oak1" file="mesh/Lower_rails__oak1.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Lower_rails__oak5" file="mesh/Lower_rails__oak5.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Lower_rails__oak0" file="mesh/Lower_rails__oak0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Lower_rails__chrome" file="mesh/Lower_rails__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Lower_rails__silver" file="mesh/Lower_rails__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Upper_rails__ivory" file="mesh/Upper_rails__ivory.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Upper_rails__black" file="mesh/Upper_rails__black.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Upper_rails__brass" file="mesh/Upper_rails__brass.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_01__chrome" file="mesh/Low_01__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_01__silver" file="mesh/Low_01__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_01__oak0" file="mesh/Low_01__oak0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_02__chrome" file="mesh/Low_02__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_02__silver" file="mesh/Low_02__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_02__oak3" file="mesh/Low_02__oak3.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_03__chrome" file="mesh/Low_03__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_03__silver" file="mesh/Low_03__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_03__oak1" file="mesh/Low_03__oak1.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_04__chrome" file="mesh/Low_04__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_04__silver" file="mesh/Low_04__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_04__oak4" file="mesh/Low_04__oak4.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_05__chrome" file="mesh/Low_05__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_05__silver" file="mesh/Low_05__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_05__oak2" file="mesh/Low_05__oak2.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_06__chrome" file="mesh/Low_06__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_06__silver" file="mesh/Low_06__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_06__oak5" file="mesh/Low_06__oak5.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_07__chrome" file="mesh/Low_07__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_07__silver" file="mesh/Low_07__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_07__oak3" file="mesh/Low_07__oak3.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_08__chrome" file="mesh/Low_08__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_08__silver" file="mesh/Low_08__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_08__oak0" file="mesh/Low_08__oak0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_09__chrome" file="mesh/Low_09__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_09__silver" file="mesh/Low_09__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_09__oak4" file="mesh/Low_09__oak4.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_10__chrome" file="mesh/Low_10__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_10__silver" file="mesh/Low_10__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_10__oak1" file="mesh/Low_10__oak1.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_11__chrome" file="mesh/Low_11__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_11__silver" file="mesh/Low_11__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_11__oak5" file="mesh/Low_11__oak5.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_12__chrome" file="mesh/Low_12__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_12__silver" file="mesh/Low_12__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Low_12__oak2" file="mesh/Low_12__oak2.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_01__chrome" file="mesh/High_01__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_01__silver" file="mesh/High_01__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_01__oak1" file="mesh/High_01__oak1.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_02__chrome" file="mesh/High_02__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_02__silver" file="mesh/High_02__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_02__oak4" file="mesh/High_02__oak4.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_03__chrome" file="mesh/High_03__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_03__silver" file="mesh/High_03__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_03__oak2" file="mesh/High_03__oak2.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_04__chrome" file="mesh/High_04__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_04__silver" file="mesh/High_04__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_04__oak5" file="mesh/High_04__oak5.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_05__chrome" file="mesh/High_05__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_05__silver" file="mesh/High_05__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_05__oak3" file="mesh/High_05__oak3.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_06__chrome" file="mesh/High_06__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_06__silver" file="mesh/High_06__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_06__oak0" file="mesh/High_06__oak0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_07__chrome" file="mesh/High_07__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_07__silver" file="mesh/High_07__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_07__oak4" file="mesh/High_07__oak4.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_08__chrome" file="mesh/High_08__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_08__silver" file="mesh/High_08__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_08__oak1" file="mesh/High_08__oak1.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_09__chrome" file="mesh/High_09__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_09__silver" file="mesh/High_09__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_09__oak5" file="mesh/High_09__oak5.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_10__chrome" file="mesh/High_10__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_10__silver" file="mesh/High_10__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_10__oak2" file="mesh/High_10__oak2.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_11__chrome" file="mesh/High_11__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_11__silver" file="mesh/High_11__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_11__oak0" file="mesh/High_11__oak0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_12__chrome" file="mesh/High_12__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_12__silver" file="mesh/High_12__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="High_12__oak3" file="mesh/High_12__oak3.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Underlight__warmLED" file="mesh/Underlight__warmLED.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Underlight__led" file="mesh/Underlight__led.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Underlight__chrome" file="mesh/Underlight__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Underlight__silver" file="mesh/Underlight__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Soffit__oak4" file="mesh/Soffit__oak4.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Soffit__black" file="mesh/Soffit__black.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Soffit__track" file="mesh/Soffit__track.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Soffit__blueLED" file="mesh/Soffit__blueLED.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Soffit__blueblack" file="mesh/Soffit__blueblack.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Soffit__chrome" file="mesh/Soffit__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Soffit__oak0" file="mesh/Soffit__oak0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Soffit__silver" file="mesh/Soffit__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Soffit__oak1" file="mesh/Soffit__oak1.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Soffit__oak2" file="mesh/Soffit__oak2.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Soffit__oak3" file="mesh/Soffit__oak3.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Soffit__oak5" file="mesh/Soffit__oak5.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Yellow_station__honey" file="mesh/Yellow_station__honey.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Yellow_station__lemon" file="mesh/Yellow_station__lemon.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Yellow_station__led" file="mesh/Yellow_station__led.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Yellow_station__brand" file="mesh/Yellow_station__brand.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Yellow_station__black" file="mesh/Yellow_station__black.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Yellow_station__stroke" file="mesh/Yellow_station__stroke.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Yellow_station__bone" file="mesh/Yellow_station__bone.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Glass_display__glass" file="mesh/Glass_display__glass.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Glass_display__blacksteel" file="mesh/Glass_display__blacksteel.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Glass_display__blueblack" file="mesh/Glass_display__blueblack.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Glass_display__silver" file="mesh/Glass_display__silver.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Glass_display__track" file="mesh/Glass_display__track.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Glass_display__black" file="mesh/Glass_display__black.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Glass_display__chrome" file="mesh/Glass_display__chrome.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Tent_1__ivory" file="mesh/Tent_1__ivory.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Tent_1__card" file="mesh/Tent_1__card.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Tent_2__ivory" file="mesh/Tent_2__ivory.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Tent_2__card" file="mesh/Tent_2__card.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__bone" file="mesh/Orchid_west__bone.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__black" file="mesh/Orchid_west__black.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__bud" file="mesh/Orchid_west__bud.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__chip" file="mesh/Orchid_west__chip.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__heart" file="mesh/Orchid_west__heart.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__leaf0" file="mesh/Orchid_west__leaf0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__lip" file="mesh/Orchid_west__lip.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__petal0" file="mesh/Orchid_west__petal0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__petal1" file="mesh/Orchid_west__petal1.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__petal2" file="mesh/Orchid_west__petal2.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__petal3" file="mesh/Orchid_west__petal3.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__soil" file="mesh/Orchid_west__soil.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__stalk" file="mesh/Orchid_west__stalk.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__stem" file="mesh/Orchid_west__stem.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_west__ivory" file="mesh/Orchid_west__ivory.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__bone" file="mesh/Orchid_center__bone.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__bud" file="mesh/Orchid_center__bud.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__chip" file="mesh/Orchid_center__chip.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__heart" file="mesh/Orchid_center__heart.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__leaf0" file="mesh/Orchid_center__leaf0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__lip" file="mesh/Orchid_center__lip.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__petal0" file="mesh/Orchid_center__petal0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__petal1" file="mesh/Orchid_center__petal1.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__petal2" file="mesh/Orchid_center__petal2.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__petal3" file="mesh/Orchid_center__petal3.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__soil" file="mesh/Orchid_center__soil.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__stem" file="mesh/Orchid_center__stem.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__tray" file="mesh/Orchid_center__tray.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__bone" file="mesh/Fern_west__bone.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__frond0" file="mesh/Fern_west__frond0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__frond1" file="mesh/Fern_west__frond1.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__frond2" file="mesh/Fern_west__frond2.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__frond3" file="mesh/Fern_west__frond3.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__frond4" file="mesh/Fern_west__frond4.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__frond5" file="mesh/Fern_west__frond5.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__stem" file="mesh/Fern_west__stem.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_west__soil" file="mesh/Fern_west__soil.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_east__bone" file="mesh/Fern_east__bone.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_east__frond0" file="mesh/Fern_east__frond0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_east__frond1" file="mesh/Fern_east__frond1.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_east__frond2" file="mesh/Fern_east__frond2.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_east__frond3" file="mesh/Fern_east__frond3.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_east__frond4" file="mesh/Fern_east__frond4.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_east__frond5" file="mesh/Fern_east__frond5.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_east__stem" file="mesh/Fern_east__stem.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Fern_east__soil" file="mesh/Fern_east__soil.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+  </asset>
+</mujoco>

@@ -1,0 +1,22 @@
+{
+  "rest": {
+    "max_xyz_mm": 0.0,
+    "max_angle_deg": 7.2445096183544e-06
+  },
+  "eachDoor": {
+    "max_xyz_mm": 0.0,
+    "max_angle_deg": 7.2445096183544e-06
+  },
+  "open": {
+    "max_xyz_mm": 0.0,
+    "max_angle_deg": 7.2445096183544e-06
+  },
+  "push": {
+    "max_xyz_mm": 0.0,
+    "max_angle_deg": 7.2445096183544e-06
+  },
+  "pull": {
+    "max_xyz_mm": 0.0,
+    "max_angle_deg": 7.2445096183544e-06
+  }
+}

@@ -1,0 +1,57 @@
+<mujoco model="Orchid_center">
+  <compiler angle="radian" autolimits="true" inertiafromgeom="auto" />
+  <option timestep="0.0020833333333333333" integrator="implicitfast" gravity="0 0 -9.81" iterations="80" cone="elliptic" />
+  <asset>
+    <material name="bone" rgba="0.9568627451 0.9450980392 0.9215686275 1" specular="0.16" shininess="0.7249999940395355" />
+    <material name="bud" rgba="0.768627451 0.4823529412 0.7019607843 1" specular="0.16" shininess="0.5699999928474426" />
+    <material name="chip" rgba="0.4039215686 0.262745098 0.1921568627 1" specular="0.16" shininess="0.1899999976158142" />
+    <material name="heart" rgba="1 0.6901960784 0.1529411765 1" specular="0.16" shininess="0.48000001907348633" />
+    <texture type="2d" file="../mesh/leaf0.png" name="tex_leaf0" />
+    <material name="leaf0" rgba="1 1 1 1" specular="0.16" shininess="0.6100000143051147" texture="tex_leaf0" />
+    <material name="lip" rgba="0.5803921569 0.07843137255 0.2784313725 1" specular="0.16" shininess="0.5900000035762787" />
+    <texture type="2d" file="../mesh/petal0.png" name="tex_petal0" />
+    <material name="petal0" rgba="1 1 1 1" specular="0.16" shininess="0.5200000107288361" texture="tex_petal0" />
+    <texture type="2d" file="../mesh/petal1.png" name="tex_petal1" />
+    <material name="petal1" rgba="1 1 1 1" specular="0.16" shininess="0.5200000107288361" texture="tex_petal1" />
+    <texture type="2d" file="../mesh/petal2.png" name="tex_petal2" />
+    <material name="petal2" rgba="1 1 1 1" specular="0.16" shininess="0.5200000107288361" texture="tex_petal2" />
+    <texture type="2d" file="../mesh/petal3.png" name="tex_petal3" />
+    <material name="petal3" rgba="1 1 1 1" specular="0.16" shininess="0.5200000107288361" texture="tex_petal3" />
+    <material name="soil" rgba="0.1960784314 0.1450980392 0.08235294118 1" specular="0.16" shininess="0.050000011920928955" />
+    <material name="stem" rgba="0.1647058824 0.2039215686 0.07450980392 1" specular="0.16" shininess="0.3799999952316284" />
+    <material name="tray" rgba="0.5333333333 0.2431372549 0.1764705882 1" specular="0.16" shininess="0.5200000107288361" />
+    <mesh name="Orchid_center__bone" file="../mesh/Orchid_center__bone.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__bud" file="../mesh/Orchid_center__bud.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__chip" file="../mesh/Orchid_center__chip.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__heart" file="../mesh/Orchid_center__heart.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__leaf0" file="../mesh/Orchid_center__leaf0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__lip" file="../mesh/Orchid_center__lip.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__petal0" file="../mesh/Orchid_center__petal0.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__petal1" file="../mesh/Orchid_center__petal1.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__petal2" file="../mesh/Orchid_center__petal2.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__petal3" file="../mesh/Orchid_center__petal3.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__soil" file="../mesh/Orchid_center__soil.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__stem" file="../mesh/Orchid_center__stem.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+    <mesh name="Orchid_center__tray" file="../mesh/Orchid_center__tray.msh" inertia="shell" smoothnormal="true" maxhullvert="48" />
+  </asset>
+  <worldbody>
+    <body name="Orchid_center" pos="0 0 0">
+      <freejoint name="Orchid_center_q" />
+      <inertial mass="3.45" pos="0 0 0.22796" diaginertia="0.11868575 0.11868575 0.0596183" />
+      <geom name="Orchid_center_0" pos="0 0 0.1185" type="cylinder" size="0.15134 0.1185" euler="0 0 0" rgba="0.9568627451 0.9450980392 0.9215686275 1" solref=".006 1" solimp=".97 .999 .001" friction=".48 .003 .00015" group="3" />
+      <geom name="V_Orchid_center__bone" type="mesh" mesh="Orchid_center__bone" material="bone" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__bud" type="mesh" mesh="Orchid_center__bud" material="bud" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__chip" type="mesh" mesh="Orchid_center__chip" material="chip" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__heart" type="mesh" mesh="Orchid_center__heart" material="heart" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__leaf0" type="mesh" mesh="Orchid_center__leaf0" material="leaf0" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__lip" type="mesh" mesh="Orchid_center__lip" material="lip" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__petal0" type="mesh" mesh="Orchid_center__petal0" material="petal0" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__petal1" type="mesh" mesh="Orchid_center__petal1" material="petal1" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__petal2" type="mesh" mesh="Orchid_center__petal2" material="petal2" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__petal3" type="mesh" mesh="Orchid_center__petal3" material="petal3" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__soil" type="mesh" mesh="Orchid_center__soil" material="soil" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__stem" type="mesh" mesh="Orchid_center__stem" material="stem" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="V_Orchid_center__tray" type="mesh" mesh="Orchid_center__tray" material="tray" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+  </worldbody>
+</mujoco>
