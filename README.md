@@ -1,3 +1,13 @@
+# 木饰面陈列区 · 六件可交互资产
+
+[下载组合场景 ZIP](https://github.com/m84650126-boop/piper-task-library/raw/refs/heads/alcove-simulation/scenes/alcove_six.zip) · [运行说明](scenes/alcove_six/README.md) · [六件独立资产](scenes/handled5_v3/README.md) · [陈列区全景](scenes/alcove_six/wide.png)
+
+![台面上的六件资产](scenes/alcove_six/table.png)
+
+本次加入杯子、餐叉、卷尺、剥线钳、螺栓和螺母，保留原有八件陈设与 24 扇柜门。独立运行包包含 Blender、GLB、两种 MuJoCo 场景、离线三维预览和仿真检查。运行包 SHA-256 为 `707e79d2db5430da78ff2937db807dadf296998cba21e5cdd0fa4fd7161137c9`。
+
+---
+
 # 木饰面陈列区 · 交互仿真环境
 
 [进入场景与运行说明](scenes/alcove/README.md) · [32 个独立资产](scenes/alcove/assets/README.md) · [查看柜门开启状态](scenes/alcove/opened.png)
