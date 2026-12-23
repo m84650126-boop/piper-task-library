@@ -1,0 +1,123 @@
+<mujoco model="tape">
+  <compiler angle="radian" autolimits="true" inertiafromgeom="false" fusestatic="false" />
+  <option timestep="0.00025" integrator="implicitfast" cone="elliptic" iterations="80" tolerance="1e-10" impratio="50" ccd_tolerance="1e-10" />
+  <statistic extent="0.23" center="-0.017 0 0.033" />
+  <visual>
+    <global azimuth="111" elevation="-27" offwidth="1200" offheight="900" />
+    <map znear=".003" zfar="40" />
+    <headlight ambient=".43 .43 .47" diffuse=".49 .48 .48" specular=".12 .12 .12" />
+  </visual>
+  <asset>
+    <material name="ribbon_enamel" rgba=".92 .94 .95 1" specular=".27" />
+    <material name="seam" rgba="0.06844678987 0.07169607208 0.0749576785 1" shininess="0.4770000010728836" specular="0.16" />
+    <mesh name="Cassette_seam" file="mesh/Cassette_seam.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <material name="darkmetal" rgba="0.3287203189 0.3398237576 0.3770497168 1" shininess="0.675" specular="0.5560000157356263" />
+    <mesh name="Cassette_darkmetal" file="mesh/Cassette_darkmetal.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <material name="white" rgba="0.9676038781 0.9595188184 0.9272357818 1" shininess="0.5220000118017197" specular="0.16" />
+    <mesh name="Cassette_white" file="mesh/Cassette_white.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <material name="amber" rgba="0.9191795244 0.6765183583 0.1285305852 1" shininess="0.5220000118017197" specular="0.16" />
+    <mesh name="Cassette_amber" file="mesh/Cassette_amber.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <material name="sulfur" rgba="1 0.8110138401 0.1805688341 1" shininess="0.5759999871253968" specular="0.16" />
+    <mesh name="Cassette_sulfur" file="mesh/Cassette_sulfur.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <material name="bright" rgba="0.9272357818 0.9232069117 0.8990646419 1" shininess="0.7110000059008599" specular="0.6605000144243242" />
+    <mesh name="Cassette_bright" file="mesh/Cassette_bright.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <material name="chrome" rgba="0.8469429958 0.8509430974 0.8629527236 1" shininess="0.7677000001072883" specular="0.6879999881982805" />
+    <mesh name="Cassette_chrome" file="mesh/Cassette_chrome.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <material name="steel" rgba="0.7001029048 0.731651934 0.7553886028 1" shininess="0.6777000054717064" specular="0.6330000078678132" />
+    <mesh name="Cassette_steel" file="mesh/Cassette_steel.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <material name="iron" rgba="0.145710944 0.1526318516 0.1665514789 1" shininess="0.6120000064373017" specular="0.5230000144243241" />
+    <mesh name="Cassette_iron" file="mesh/Cassette_iron.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <material name="rubber" rgba="0.1115399809 0.1149218613 0.1251166033 1" shininess="0.3059999763965607" specular="0.16" />
+    <mesh name="Cassette_rubber" file="mesh/Cassette_rubber.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <material name="matte" rgba="0.1595790104 0.1630621384 0.1735483558 1" shininess="0.40499998927116393" specular="0.18750000040978193" />
+    <mesh name="Cassette_matte" file="mesh/Cassette_matte.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <material name="lemon" rgba="1 0.8509430974 0.244702847 1" shininess="0.5580000042915344" specular="0.16" />
+    <mesh name="Cassette_lemon" file="mesh/Cassette_lemon.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <material name="oxblood" rgba="0.6922339107 0.1595790104 0.2053156514 1" shininess="0.5310000032186508" specular="0.16" />
+    <mesh name="Cassette_oxblood" file="mesh/Cassette_oxblood.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <material name="webbing" rgba="0.149168051 0.149168051 0.1561022082 1" shininess="0.24299998283386232" specular="0.16" />
+    <mesh name="Cassette_webbing" file="mesh/Cassette_webbing.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <material name="gun" rgba="0.2017643873 0.2088720368 0.2339044496 1" shininess="0.5939999967813492" specular="0.5119999921321869" />
+    <mesh name="ThumbLock_gun" file="mesh/ThumbLock_gun.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <mesh name="ThumbLock_matte" file="mesh/ThumbLock_matte.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <material name="coral" rgba="0.8990646419 0.3066078952 0.2267284079 1" shininess="0.6120000064373017" specular="0.16" />
+    <mesh name="Brake_coral" file="mesh/Brake_coral.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <mesh name="Blade00_bright" file="mesh/Blade00_bright.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <mesh name="Blade00_iron" file="mesh/Blade00_iron.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <mesh name="Blade00_steel" file="mesh/Blade00_steel.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <mesh name="Blade00_gun" file="mesh/Blade00_gun.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+    <mesh name="Blade00_white" file="mesh/Blade00_white.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+  </asset>
+  <worldbody>
+    <light pos="-.25 -.23 .41" dir=".32 .42 -1" directional="true" diffuse=".4 .38 .36" castshadow="false" />
+    <body name="Cassette" pos="0 0 0" euler="0 0 0">
+      <freejoint name="Cassette_free" />
+      <inertial mass="0.098" pos="-0.002 0.001 0.031" diaginertia="4.345483333e-05 7.346733333e-05 5.002083333e-05" />
+      <geom name="Cassette_block1" type="box" pos="0.00065 0 0.01281" size="0.0347 0.01585 0.01281" euler="0 0 0" rgba=".16 .72 .58 .32" group="3" friction="0.53 0.00065 1e-05" contype="2" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Cassette_case2" type="cylinder" pos="-0.003 0 0.0357" size="0.03319 0.01668" euler="1.570796327 0 0" rgba=".16 .72 .58 .32" group="3" friction="0.53 0.00065 1e-05" contype="2" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Cassette_block3" type="box" pos="-0.003 0.0202 0.035" size="0.0078 0.00325 0.016" euler="0 0 0" rgba=".16 .72 .58 .32" group="3" friction="0.53 0.00065 1e-05" contype="2" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <body name="Spool" pos="-0.003 0 0.0357" euler="0 0 0">
+        <inertial mass="0.07" pos="0 0 0" diaginertia="2.1e-05 3.9e-05 2.1e-05" />
+        <joint type="hinge" axis="0 -1 0" name="unwind" springref="-232" stiffness=".000125" damping=".00036" />
+        <geom name="brake_drum" type="cylinder" size=".024 .0105" euler="1.570796327 0 0" contype="4" conaffinity="8" group="3" density="0" friction=".86 .0001 .00001" condim="3" solref=".00075 1" solimp=".999 .9999 .00005" rgba="1 .34 .05 .8" />
+        <geom name="reel_shell" type="cylinder" size=".02396 .0104" euler="1.570796327 0 0" group="1" rgba=".23 .25 .27 1" contype="0" conaffinity="0" />
+        <geom name="reel_mark" type="box" size=".010 .0003 .001" pos=".012 -.0104 0" group="1" rgba="1 .7 0 1" contype="0" conaffinity="0" />
+      </body>
+      <body name="ThumbLock" pos="0.0382 0 0.03165" euler="0 0 0">
+        <inertial mass="0.003" pos="0 0 0" diaginertia="1.3e-07 5.525e-08 8.725e-08" />
+        <joint name="ThumbLock_slider" type="slide" range="0 0.0092" axis="0 0 -1" damping=".65" armature=".009" />
+        <geom name="ThumbLock_block4" type="box" pos="0 0 0" size="0.0025 0.009 0.007" euler="0 0 0" rgba=".16 .72 .58 .32" group="3" friction="0.53 0.00065 1e-05" contype="2" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+        <geom name="ThumbLock_pad" type="sphere" pos="-0.0412 0 0.03805" size=".002" contype="8" conaffinity="4" group="3" density="0" friction=".86 .0001 .00001" condim="3" solref=".00075 1" solimp=".999 .9999 .00005" rgba="1 .34 .05 .8" />
+        <geom name="visual_ThumbLock_gun" type="mesh" material="gun" mesh="ThumbLock_gun" group="1" contype="0" conaffinity="0" density="0" />
+        <geom name="visual_ThumbLock_matte" type="mesh" material="matte" mesh="ThumbLock_matte" group="1" contype="0" conaffinity="0" density="0" />
+      </body>
+      <body name="Brake" pos="0.018 -0.0181 0.021" euler="0 0 0">
+        <inertial mass="0.003" pos="0 0 0" diaginertia="2.84225e-08 5e-08 2.84225e-08" />
+        <joint name="Brake_slider" type="slide" range="0 0.0028" axis="0 1 0" damping=".65" armature=".009" />
+        <geom name="Brake_block5" type="box" pos="0 0 0" size="0.005 0.00185 0.005" euler="0 0 0" rgba=".16 .72 .58 .32" group="3" friction="0.53 0.00065 1e-05" contype="2" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+        <geom name="Brake_pad" type="sphere" pos="-0.004 0.0037 0.0147" size=".002" contype="8" conaffinity="4" group="3" density="0" friction=".86 .0001 .00001" condim="3" solref=".00075 1" solimp=".999 .9999 .00005" rgba="1 .34 .05 .8" />
+        <geom name="visual_Brake_coral" type="mesh" material="coral" mesh="Brake_coral" group="1" contype="0" conaffinity="0" density="0" />
+      </body>
+      <body name="Blade00" pos="0.03874 0 0.0094" euler="0 0 0">
+        <inertial mass="0.0064" pos="-0.006 0 0" diaginertia="2.017333333e-07 2.325333333e-07 3.958666667e-07" />
+        <joint name="payout" type="slide" axis="1 0 0" range="0 5" damping="1.45" solreflimit=".0007 1" solimplimit=".999 .9999 .0001" />
+        <geom name="Blade00_blade6" type="box" pos="-0.01 0 0" size="0.01 0.00925 0.000175" euler="0 0 0" rgba=".16 .72 .58 .32" group="3" friction="0.53 0.00065 1e-05" contype="2" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+        <geom name="Blade00_hook7" type="box" pos="0.00046 0 -0.00362" size="0.000485 0.00865 0.004455" euler="0 0 0" rgba=".16 .72 .58 .32" group="3" friction="0.53 0.00065 1e-05" contype="2" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+        <site name="pull_point" pos=".001 0 -.004" size=".0012" group="4" />
+        <geom name="visual_Blade00_bright" type="mesh" material="bright" mesh="Blade00_bright" group="1" contype="0" conaffinity="0" density="0" />
+        <geom name="visual_Blade00_iron" type="mesh" material="iron" mesh="Blade00_iron" group="1" contype="0" conaffinity="0" density="0" />
+        <geom name="visual_Blade00_steel" type="mesh" material="steel" mesh="Blade00_steel" group="1" contype="0" conaffinity="0" density="0" />
+        <geom name="visual_Blade00_gun" type="mesh" material="gun" mesh="Blade00_gun" group="1" contype="0" conaffinity="0" density="0" />
+        <geom name="visual_Blade00_white" type="mesh" material="white" mesh="Blade00_white" group="1" contype="0" conaffinity="0" density="0" />
+      </body>
+      <geom name="visual_Cassette_seam" type="mesh" material="seam" mesh="Cassette_seam" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="visual_Cassette_darkmetal" type="mesh" material="darkmetal" mesh="Cassette_darkmetal" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="visual_Cassette_white" type="mesh" material="white" mesh="Cassette_white" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="visual_Cassette_amber" type="mesh" material="amber" mesh="Cassette_amber" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="visual_Cassette_sulfur" type="mesh" material="sulfur" mesh="Cassette_sulfur" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="visual_Cassette_bright" type="mesh" material="bright" mesh="Cassette_bright" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="visual_Cassette_chrome" type="mesh" material="chrome" mesh="Cassette_chrome" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="visual_Cassette_steel" type="mesh" material="steel" mesh="Cassette_steel" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="visual_Cassette_iron" type="mesh" material="iron" mesh="Cassette_iron" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="visual_Cassette_rubber" type="mesh" material="rubber" mesh="Cassette_rubber" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="visual_Cassette_matte" type="mesh" material="matte" mesh="Cassette_matte" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="visual_Cassette_lemon" type="mesh" material="lemon" mesh="Cassette_lemon" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="visual_Cassette_oxblood" type="mesh" material="oxblood" mesh="Cassette_oxblood" group="1" contype="0" conaffinity="0" density="0" />
+      <geom name="visual_Cassette_webbing" type="mesh" material="webbing" mesh="Cassette_webbing" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="ThumbLock_input_m" joint="ThumbLock_slider" kp="16500" kv="11" ctrlrange="0 0.0092" forcerange="-25 25" />
+    <position name="Brake_input_m" joint="Brake_slider" kp="18500" kv="11" ctrlrange="0 0.0028" forcerange="-25 25" />
+    <motor name="pull_N" joint="payout" gear="1" ctrlrange="0 12" />
+  </actuator>
+  <equality>
+    <joint name="winding" joint1="payout" joint2="unwind" polycoef="0 0.026 -9.54929658551e-06 0 0" solref=".0006 1" solimp=".999 .9999 .00001" />
+  </equality>
+  <deformable>
+    <skin name="Blade" material="ribbon_enamel" vertex="0.0188 -0.0092 0.00893 0.0188 -0.0092 0.00913 0.0188 0.0092 0.00893 0.0188 0.0092 0.00913 0.03874 -0.0092 0.00893 0.03874 -0.0092 0.00913 0.03874 0.0092 0.00893 0.03874 0.0092 0.00913" face="0 1 3 0 3 2 4 6 7 4 7 5 0 4 5 0 5 1 2 3 7 2 7 6 1 5 7 1 7 3 0 2 6 0 6 4">
+      <bone body="Cassette" bindpos="0 0 0" bindquat="1 0 0 0" vertid="0 1 2 3" vertweight="1 1 1 1" />
+      <bone body="Blade00" bindpos=".03874 0 .0094" bindquat="1 0 0 0" vertid="4 5 6 7" vertweight="1 1 1 1" />
+    </skin>
+  </deformable>
+</mujoco>

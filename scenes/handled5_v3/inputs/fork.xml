@@ -1,0 +1,52 @@
+<mujoco model="fork">
+  <compiler angle="radian" autolimits="true" inertiafromgeom="false" fusestatic="false" />
+  <option timestep="0.00025" integrator="implicitfast" cone="elliptic" iterations="80" tolerance="1e-10" />
+  <statistic extent="0.174" center="0 0 0.005" />
+  <visual>
+    <global azimuth="111" elevation="-27" offwidth="1200" offheight="900" />
+    <map znear=".003" zfar="40" />
+    <headlight ambient=".43 .43 .47" diffuse=".49 .48 .48" specular=".12 .12 .12" />
+  </visual>
+  <asset>
+    <material name="chrome" rgba="0.8469429958 0.8509430974 0.8629527236 1" shininess="0.7677000001072883" specular="0.6879999881982805" />
+    <mesh name="Fork_chrome" file="mesh/Fork_chrome.msh" inertia="shell" maxhullvert="48" smoothnormal="true" />
+  </asset>
+  <worldbody>
+    <light pos="-.25 -.23 .41" dir=".32 .42 -1" directional="true" diffuse=".4 .38 .36" castshadow="false" />
+    <body name="Fork" pos="0 0 0" euler="0 0 0">
+      <freejoint name="Fork_free" />
+      <inertial mass="0.032" pos="-0.007 0 0.0058" diaginertia="8.986666667e-07 7.637866667e-05 7.684533333e-05" />
+      <geom name="Fork_bar1" type="box" pos="-0.07715 0 0.00357" size="0.003196586902 0.0066 0.00148" euler="0 -0.03173537353 0" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_bar2" type="box" pos="-0.0675 0 0.00405" size="0.006556098218 0.00909 0.00148" euler="0 -0.05839507237 0" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_bar3" type="box" pos="-0.053 0 0.005535" size="0.008120953504 0.006175 0.00148" euler="0 -0.1372565135 0" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_bar4" type="box" pos="-0.033 0 0.00825" size="0.01215252246 0.003175 0.00096" euler="0 -0.13337022 0" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_bar5" type="box" pos="-0.0075 0 0.01074" size="0.01357365108 0.002675 0.00096" euler="0 -0.06509309355 0" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_bar6" type="box" pos="0.012 0 0.01133" size="0.006052004245 0.002795 0.00096" euler="0 0.04829574865 0" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_bar7" type="box" pos="0.022 0 0.00951" size="0.004327627698 0.006175 0.00096" euler="0 0.3653297454 0" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_bar8" type="box" pos="0.02925 0 0.005935" size="0.003884860023 0.0098 0.000765" euler="0 0.561635883 0" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_bar9" type="box" pos="0.0353 0 0.00288" size="0.003021592011 0.01024 0.000765" euler="0 0.3461877717 0" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_bar10" type="box" pos="0.04025 0 0.00162" size="0.002209486082 0.0104 0.000765" euler="0 0.1157592177 0" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine11" type="box" pos="0.04464 -0.00858648 0.001472424781" size="0.002409187429 0.001575 0.0007" euler="0 0.04222023516 -0.04197533011" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine12" type="box" pos="0.0505 -0.0088326 0.001528218591" size="0.0035515388 0.00135 0.0007" euler="0 -0.04438330964 -0.04197533011" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine13" type="box" pos="0.0585 -0.0091686 0.002354593682" size="0.004598645365 0.00103 0.0007" euler="0 -0.1478473564 -0.04197533011" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine14" type="box" pos="0.0675 -0.0095466 0.004102039755" size="0.004675863835 0.0008 0.000525" euler="0 -0.2346419732 -0.04197533011" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine15" type="box" pos="0.0761 -0.0099078 0.006479164922" size="0.004349751341 0.00049 0.000525" euler="0 -0.3068967898 -0.04197533011" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine16" type="box" pos="0.04464 -0.00286216 0.001079158309" size="0.002407740628 0.001575 0.0007" euler="0 0.04609213815 -0.01399908544" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine17" type="box" pos="0.0505 -0.0029442 0.001112024288" size="0.003548211203 0.00135 0.0007" euler="0 -0.0404685514 -0.01399908544" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine18" type="box" pos="0.0585 -0.0030562 0.001906065965" size="0.004592469403 0.00103 0.0007" euler="0 -0.1439412632 -0.01399908544" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine19" type="box" pos="0.0675 -0.0031822 0.003615782195" size="0.004667994258 0.0008 0.000525" euler="0 -0.2307702907 -0.01399908544" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine20" type="box" pos="0.0761 -0.0033026 0.005955462769" size="0.004341222003 0.00049 0.000525" euler="0 -0.3030846578 -0.01399908544" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine21" type="box" pos="0.04464 0.00286216 0.001079158309" size="0.002407740628 0.001575 0.0007" euler="0 0.04609213815 0.01399908544" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine22" type="box" pos="0.0505 0.0029442 0.001112024288" size="0.003548211203 0.00135 0.0007" euler="0 -0.0404685514 0.01399908544" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine23" type="box" pos="0.0585 0.0030562 0.001906065965" size="0.004592469403 0.00103 0.0007" euler="0 -0.1439412632 0.01399908544" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine24" type="box" pos="0.0675 0.0031822 0.003615782195" size="0.004667994258 0.0008 0.000525" euler="0 -0.2307702907 0.01399908544" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine25" type="box" pos="0.0761 0.0033026 0.005955462769" size="0.004341222003 0.00049 0.000525" euler="0 -0.3030846578 0.01399908544" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine26" type="box" pos="0.04464 0.00858648 0.001472424781" size="0.002409187429 0.001575 0.0007" euler="0 0.04222023516 0.04197533011" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine27" type="box" pos="0.0505 0.0088326 0.001528218591" size="0.0035515388 0.00135 0.0007" euler="0 -0.04438330964 0.04197533011" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine28" type="box" pos="0.0585 0.0091686 0.002354593682" size="0.004598645365 0.00103 0.0007" euler="0 -0.1478473564 0.04197533011" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine29" type="box" pos="0.0675 0.0095466 0.004102039755" size="0.004675863835 0.0008 0.000525" euler="0 -0.2346419732 0.04197533011" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="Fork_tine30" type="box" pos="0.0761 0.0099078 0.006479164922" size="0.004349751341 0.00049 0.000525" euler="0 -0.3068967898 0.04197533011" rgba=".16 .72 .58 .32" group="3" friction="0.28 0.00065 1e-05" contype="1" conaffinity="1" solref=".0025 1" solimp=".94 .999 .0002" condim="4" />
+      <geom name="visual_Fork_chrome" type="mesh" material="chrome" mesh="Fork_chrome" group="1" contype="0" conaffinity="0" density="0" />
+    </body>
+  </worldbody>
+</mujoco>

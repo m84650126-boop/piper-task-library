@@ -1,0 +1,151 @@
+{
+  "mug": {
+    "visual": {
+      "Mug": {
+        "faces": 15304,
+        "nmaterial": 3
+      }
+    },
+    "colliders": 106,
+    "friction_prior": 0.41,
+    "nv": 6,
+    "nmesh": 3,
+    "initial_contacts": 0,
+    "kg": 0.098,
+    "joints": [
+      "Mug_free"
+    ]
+  },
+  "fork": {
+    "visual": {
+      "Fork": {
+        "faces": 6220,
+        "nmaterial": 1
+      }
+    },
+    "colliders": 30,
+    "friction_prior": 0.28,
+    "nv": 6,
+    "nmesh": 1,
+    "initial_contacts": 0,
+    "kg": 0.032,
+    "joints": [
+      "Fork_free"
+    ]
+  },
+  "bolt": {
+    "visual": {
+      "Bolt": {
+        "faces": 67352,
+        "nmaterial": 3
+      }
+    },
+    "colliders": 357,
+    "friction_prior": 0.23,
+    "nv": 6,
+    "nmesh": 4,
+    "initial_contacts": 0,
+    "kg": 0.022,
+    "joints": [
+      "Bolt_free"
+    ]
+  },
+  "nut": {
+    "visual": {
+      "Nut": {
+        "faces": 49448,
+        "nmaterial": 1
+      }
+    },
+    "colliders": 124,
+    "friction_prior": 0.23,
+    "nv": 6,
+    "nmesh": 2,
+    "initial_contacts": 0,
+    "kg": 0.0104,
+    "joints": [
+      "Nut_free"
+    ]
+  },
+  "pair": {
+    "visual": {
+      "Bolt": {
+        "faces": 67352,
+        "nmaterial": 3
+      },
+      "Nut": {
+        "faces": 49448,
+        "nmaterial": 1
+      }
+    },
+    "colliders": 481,
+    "friction_prior": 0.23,
+    "nv": 2,
+    "nmesh": 6,
+    "initial_contacts": 0,
+    "kg": 0.0324,
+    "joints": [
+      "turn",
+      "advance"
+    ]
+  },
+  "stripper": {
+    "visual": {
+      "FixedJaw": {
+        "faces": 14896,
+        "nmaterial": 11
+      },
+      "Lever": {
+        "faces": 11126,
+        "nmaterial": 9
+      },
+      "ReturnCoil": {
+        "faces": 4656,
+        "nmaterial": 1
+      }
+    },
+    "colliders": 14,
+    "friction_prior": 0.56,
+    "nv": 7,
+    "nmesh": 20,
+    "initial_contacts": 0,
+    "kg": 0.128,
+    "joints": [
+      "FixedJaw_free",
+      "close"
+    ]
+  },
+  "tape": {
+    "visual": {
+      "Cassette": {
+        "faces": 44232,
+        "nmaterial": 14
+      },
+      "ThumbLock": {
+        "faces": 2376,
+        "nmaterial": 2
+      },
+      "Brake": {
+        "faces": 620,
+        "nmaterial": 1
+      },
+      "Blade00": {
+        "faces": 4116,
+        "nmaterial": 5
+      }
+    },
+    "colliders": 10,
+    "friction_prior": 0.53,
+    "nv": 10,
+    "nmesh": 22,
+    "initial_contacts": 0,
+    "kg": 0.1804,
+    "joints": [
+      "Cassette_free",
+      "unwind",
+      "ThumbLock_slider",
+      "Brake_slider",
+      "payout"
+    ]
+  }
+}

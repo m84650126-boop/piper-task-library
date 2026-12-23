@@ -1,0 +1,8 @@
+*.glb binary
+*.blend binary
+*.msh binary
+*.npz binary
+*.jpg binary
+model.js binary linguist-generated=true
+motion.js binary linguist-generated=true
+vendor/three.min.js binary linguist-vendored=true
